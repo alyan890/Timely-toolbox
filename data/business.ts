@@ -14,7 +14,7 @@ export type SocialLink = {
 export const business = {
   name: "The Timely Toolbox LLC",
   shortName: "The Timely Toolbox",
-  tagline: "Drive Safe. Stay on the Road.",
+  tagline: "Fixing It Right, On Time, Every Time.",
   domain: "https://www.thetimelytoolbox.com", // confirm www vs. non-www before launch
   city: "Maricopa",
   state: "Arizona",
