@@ -14,7 +14,7 @@ import { fleetService, mainServices, specialtyServices } from "@/data/services";
 export const metadata: Metadata = {
   title: "Automotive Services",
   description:
-    "Engine repair, diagnostics, electrical, brakes, suspension and general maintenance in Maricopa, Arizona. Appointment-based service from The Timely Toolbox."
+    "Mobile engine repair, diagnostics, electrical, brakes, suspension and maintenance that comes to you in Maricopa, Casa Grande and Chandler, AZ."
 };
 
 const moreServices = [
@@ -41,7 +41,7 @@ export default function ServicesPage() {
         crumbs={[{ label: "Home", href: "/" }, { label: "Services" }]}
         eyebrow="Our Services"
         title="Complete Automotive Solutions"
-        intro="Diagnosis first, then the right repair. Explore the services below or send a request describing what your vehicle is doing."
+        intro="Mobile service that comes to you: diagnosis first, then the right repair. Explore the services below or send a request describing what your vehicle is doing."
         image="/images/real-general-repair.webp"
         imageAlt="Technician working under the hood of a red Lincoln"
       >

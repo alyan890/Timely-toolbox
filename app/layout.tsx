@@ -3,6 +3,7 @@ import { Barlow_Condensed, Inter } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { MobileActionBar } from "@/components/layout/MobileActionBar";
 import { Navbar } from "@/components/layout/Navbar";
+import { LocalBusinessSchema } from "@/components/seo/LocalBusinessSchema";
 import { business } from "@/data/business";
 import "./globals.css";
 
@@ -24,11 +25,11 @@ const bodyFont = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(business.domain),
   title: {
-    default: "The Timely Toolbox LLC",
+    default: "The Timely Toolbox | Mobile Auto Repair & Diagnostics in Maricopa, AZ",
     template: "%s | The Timely Toolbox LLC"
   },
   description:
-    "Professional automotive repair and specialty services in Maricopa, Arizona.",
+    "Mobile automotive diagnostics and repair that comes to you in Maricopa, Casa Grande, Chandler and across Arizona. ASE certified, voted Top 3 in Maricopa.",
   applicationName: "The Timely Toolbox LLC",
   openGraph: {
     type: "website",
@@ -59,6 +60,7 @@ export default function RootLayout({
         </div>
         <Footer />
         <MobileActionBar />
+        <LocalBusinessSchema />
       </body>
     </html>
   );

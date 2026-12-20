@@ -98,14 +98,14 @@ export const fleetService = {
   title: "Fleet Services & Maintenance Management",
   href: "/fleet-services",
   image: "/images/real-fleet-police-car.webp",
-  imageAlt: "Police fleet vehicle in the shop for service",
+  imageAlt: "Police fleet vehicle being serviced",
   imagePosition: "50% 62%",
   description:
-    "Repair and maintenance management for business vehicles, so your fleet spends less time down and more time on the job.",
+    "Mobile repair and maintenance for business and commercial vehicles, done on-site so your fleet spends less time down and more time on the job.",
   highlights: [
+    "On-site service at your location",
     "Scheduled maintenance planning",
     "Diagnostics & repair",
-    "Service records per vehicle",
     "Direct line to your technician"
   ]
 };
@@ -157,7 +157,7 @@ export const specialtyServices: SpecialtyService[] = [
     title: "Motorcycle Repairs",
     href: "/specialty-services#motorcycle-repairs",
     image: "/images/real-motorcycle.webp",
-    imageAlt: "Black sport motorcycle on a stand in the shop",
+    imageAlt: "Black sport motorcycle on a service stand",
     description: "Motorcycle repair, subject to scheduling availability.",
     byAvailability: true,
     tile: "wide"

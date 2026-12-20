@@ -4,9 +4,9 @@ import { Reveal } from "@/components/ui/Reveal";
 
 const facts = [
   "Voted Top 3 in Maricopa",
-  "ASE certified",
+  "ASE certified, 25+ certifications",
   "Ford & Lincoln trained",
-  "Appointment-based"
+  "Mobile: we come to you"
 ];
 
 export function AboutPreview() {
@@ -19,7 +19,7 @@ export function AboutPreview() {
         <div className="absolute inset-0 [clip-path:polygon(0_0,100%_0,100%_88%,0_100%)] lg:[clip-path:polygon(0_0,90%_0,72%_100%,0_100%)]">
           <Image
             src="/images/owner-at-work.webp"
-            alt="The owner of The Timely Toolbox working on a red Lincoln"
+            alt="Joshua Corona, owner of The Timely Toolbox, working on a red Lincoln"
             fill
             sizes="(max-width: 1023px) 100vw, 55vw"
             className="object-cover object-[50%_18%]"
@@ -43,13 +43,13 @@ export function AboutPreview() {
           id="about-preview-heading"
           className="heading-display mt-3.5 text-[2.5rem] sm:text-5xl lg:text-[3.5rem]"
         >
-          A Trusted Auto Repair Shop in Maricopa, AZ.
+          Mobile Auto Repair You Can Trust in Maricopa, AZ.
         </h2>
         <p className="mt-5 font-body text-base leading-7 text-muted-foreground">
-          The Timely Toolbox is an appointment-based automotive repair business.
-          You deal directly with the technician who works on your vehicle: no
-          front counter, no hand-offs, just honest communication and careful
-          work.
+          The Timely Toolbox LLC is an independently owned mobile repair
+          business run by Joshua Corona. Instead of a shop, we bring
+          professional diagnostics and repairs to you, with honest
+          communication and careful work on every job.
         </p>
         <ul className="mt-6 grid grid-cols-2 gap-3">
           {facts.map((fact, index) => (

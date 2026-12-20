@@ -9,7 +9,7 @@ import { appointmentHref } from "@/data/navigation";
 
 export const metadata: Metadata = {
   title: "Service Areas",
-  description: `Automotive repair and specialty services based in ${business.city}, ${business.state}. Travel outside the service area is available for $${business.pricing.travelFeePerMile} per mile.`
+  description: `Mobile auto repair and diagnostics in Maricopa, Casa Grande and Chandler, AZ, with travel throughout Arizona for $${business.pricing.travelFeePerMile} per mile.`
 };
 
 export default function ServiceAreasPage() {
@@ -21,7 +21,7 @@ export default function ServiceAreasPage() {
         crumbs={[{ label: "Home", href: "/" }, { label: "Service Areas" }]}
         eyebrow="Service Areas"
         title="Where We Work"
-        intro={`The Timely Toolbox is based in ${business.city} and serves local drivers, families and businesses.`}
+        intro={`The Timely Toolbox is a mobile repair service based in ${business.city}. We come to drivers, families and businesses across Maricopa, Casa Grande, Chandler ${business.serviceAreaNote}.`}
       >
         <Link href={appointmentHref} className="button-primary group gap-2">
           Request an Appointment
@@ -40,7 +40,7 @@ export default function ServiceAreasPage() {
                 Outside the Area?
               </h2>
               <p className="mt-4 font-body text-base leading-7 text-white/75">
-                Travel outside the service area is available for a fee of{" "}
+                Travel beyond our primary areas is available anywhere in Arizona for a fee of{" "}
                 <strong className="text-white">${pricing.travelFeePerMile} per mile</strong>. Mention your location in
                 the request form and we&apos;ll let you know what&apos;s possible.
               </p>
@@ -49,10 +49,10 @@ export default function ServiceAreasPage() {
           <Reveal className="h-full" delay={100}>
             <div className="relative h-full overflow-hidden rounded-[10px] border border-border bg-background p-7 sm:p-8">
               <span className="absolute left-0 top-0 h-[5px] w-[90px] -translate-x-2 -skew-x-[35deg] bg-secondary" aria-hidden="true" />
-              <h2 className="heading-display text-[2.25rem]">Appointment-Based Service</h2>
+              <h2 className="heading-display text-[2.25rem]">Mobile, by Appointment</h2>
               <p className="mt-4 font-body text-base leading-7 text-muted-foreground">
-                This isn&apos;t a walk-in shop. Send a text or an appointment request, and you&apos;ll get a reply to
-                confirm a time once availability is checked.
+                We&apos;re a mobile repair service, not a walk-in shop. Send a text or an appointment request, and
+                we&apos;ll confirm a time and come to you.{business.hours ? ` Hours: ${business.hours}.` : ""}
               </p>
             </div>
           </Reveal>

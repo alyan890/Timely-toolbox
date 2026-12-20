@@ -56,7 +56,7 @@ export function Hero() {
         <div className="max-w-xl">
           <p className="eyebrow mb-5 flex items-center gap-2">
             <PinIcon size={14} />
-            Maricopa, Arizona
+            Mobile auto repair · Maricopa, AZ
           </p>
           <h1
             id="hero-heading"
@@ -66,8 +66,8 @@ export function Hero() {
             <span className="block text-primary">Personal attention.</span>
           </h1>
           <p className="mt-7 max-w-md font-body text-base leading-7 text-graphite sm:text-lg">
-            Professional automotive repair and specialty services delivered
-            with the care your vehicle deserves.
+            Professional mobile diagnostics and repair that comes to you, across
+            Maricopa, Casa Grande, Chandler and beyond.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <Link href={appointmentHref} className="button-primary group gap-2">

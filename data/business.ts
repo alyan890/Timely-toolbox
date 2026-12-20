@@ -14,29 +14,34 @@ export type SocialLink = {
 export const business = {
   name: "The Timely Toolbox LLC",
   shortName: "The Timely Toolbox",
+  owner: "Joshua Corona",
   tagline: "Fixing It Right, On Time, Every Time.",
+  /** One-line description of how the business operates (mobile, not a shop). */
+  serviceType: "Mobile automotive repair and diagnostics",
   domain: "https://www.thetimelytoolbox.com", // confirm www vs. non-www before launch
   city: "Maricopa",
   state: "Arizona",
   stateCode: "AZ",
 
-  // Unconfirmed — fill in once supplied by the owner.
-  phone: null as string | null, // display format, e.g. "(520) 555-0100"
-  smsPhone: null as string | null, // if texts go to a different number
-  email: null as string | null,
-  hours: null as string | null,
+  phone: "(907) 385-9286" as string | null, // calls and texts
+  smsPhone: null as string | null, // only if texts go to a different number
+  email: null as string | null, // not shown publicly; form requests go by email separately
+  hours: "Tue–Sat: 7 AM–5 PM · Sun–Mon: Closed" as string | null,
+  /** Machine-readable hours for structured data. */
+  openingHours: { days: ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "07:00", closes: "17:00" },
   social: [] as SocialLink[],
 
-  // Confirmed service areas only. Add nearby cities once the owner confirms them.
-  serviceAreas: ["Maricopa, AZ"],
+  // Primary areas confirmed by the owner. Travel throughout Arizona is also available.
+  serviceAreas: ["Maricopa, AZ", "Casa Grande, AZ", "Chandler, AZ"],
+  serviceAreaNote: "and surrounding communities, with travel throughout Arizona",
 
-  // Verified from photos the owner supplied (award plaques, Ford/Lincoln
-  // training certificates, ASE certificate). Ask before adding logos.
+  // Confirmed by the owner and the photos he supplied (award plaques,
+  // Ford/Lincoln training certificates, ASE certificate).
   trustPoints: [
     {
       icon: "medal",
       title: "ASE Certified",
-      text: "Certified by the National Institute for Automotive Service Excellence."
+      text: "ASE credentials and 25+ technical certifications."
     },
     {
       icon: "building",
@@ -51,7 +56,7 @@ export const business = {
     {
       icon: "heart",
       title: "Honest & Dependable",
-      text: "Clear estimates and no surprise work."
+      text: "Clear estimates, no surprise work, and an A+ rating with the BBB."
     }
   ],
 
@@ -69,17 +74,19 @@ export const business = {
   }
 } as const;
 
-function digitsOnly(value: string) {
-  return value.replace(/[^\d+]/g, "");
+/** E.164 phone number (+1 for 10-digit US numbers). */
+export function toE164(value: string) {
+  const digits = value.replace(/\D/g, "");
+  return digits.length === 10 ? `+1${digits}` : `+${digits}`;
 }
 
 /** `tel:` link, or null when no phone number has been confirmed. */
 export function getCallHref() {
-  return business.phone ? `tel:${digitsOnly(business.phone)}` : null;
+  return business.phone ? `tel:${toE164(business.phone)}` : null;
 }
 
 /** `sms:` link, or null when no texting number has been confirmed. */
 export function getTextHref() {
   const number = business.smsPhone ?? business.phone;
-  return number ? `sms:${digitsOnly(number)}` : null;
+  return number ? `sms:${toE164(number)}` : null;
 }

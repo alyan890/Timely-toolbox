@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const service = getMainService(slug);
   return service
-    ? { title: `${service.title} in Maricopa, AZ`, description: serviceDetails[slug]?.intro ?? service.description }
+    ? { title: `Mobile ${service.title} in Maricopa, AZ`, description: serviceDetails[slug]?.intro ?? service.description }
     : {};
 }
 

@@ -5,19 +5,19 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 const steps = [
   {
     title: "Text or Request",
-    text: "Send a text, call, or fill in the request form with your vehicle and what's going on.",
+    text: "Send a text, call, or fill in the request form with your vehicle, what's going on and where it's parked.",
     Icon: ChatIcon,
     iconClass: "bg-foreground text-white"
   },
   {
-    title: "We Confirm a Time",
-    text: "We check availability personally and get back to you to confirm your appointment.",
+    title: "We Confirm & Come to You",
+    text: "We check availability personally, confirm a time, and bring the tools to your home or workplace.",
     Icon: CalendarCheckIcon,
     iconClass: "bg-primary text-white"
   },
   {
     title: "Back on the Road",
-    text: "Your vehicle is diagnosed and repaired with care, and you're kept in the loop on the work.",
+    text: "Your vehicle is diagnosed and repaired on-site with care, and you're kept in the loop on the work.",
     Icon: CarIcon,
     iconClass: "bg-secondary text-dark-surface"
   }

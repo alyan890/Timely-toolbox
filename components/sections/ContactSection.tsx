@@ -56,11 +56,11 @@ export function ContactSection({ isPage = false }: { isPage?: boolean }) {
 
               <div className="rounded-[10px] bg-dark-surface p-5 text-white">
                 <p className="font-heading text-[1.375rem] font-extrabold uppercase italic">
-                  Appointment-Based
+                  Mobile, by Appointment
                 </p>
                 <p className="mt-2 font-body text-[13px] leading-6 text-white/70">
-                  Requests are reviewed personally. We&apos;ll confirm a time that works once
-                  availability is checked.
+                  We come to you. Requests are reviewed personally, and we&apos;ll confirm a time
+                  and place once availability is checked.
                 </p>
                 {business.hours ? (
                   <p className="mt-2 font-body text-[13px] text-white/85">{business.hours}</p>
@@ -74,7 +74,8 @@ export function ContactSection({ isPage = false }: { isPage?: boolean }) {
                 <ul className="mt-2 space-y-1.5 font-body text-[13px] leading-5 text-muted-foreground">
                   <li>Labor rate: ${business.pricing.laborRatePerHour}/hour</li>
                   <li>Diagnostics from ${business.pricing.diagnosticsFrom}, including a general inspection</li>
-                  <li>Travel fee: ${business.pricing.travelFeePerMile}/mile outside the service area</li>
+                  <li>Service areas: Maricopa, Casa Grande, Chandler and nearby</li>
+                  <li>Travel fee: ${business.pricing.travelFeePerMile}/mile outside our primary areas</li>
                 </ul>
               </div>
             </div>

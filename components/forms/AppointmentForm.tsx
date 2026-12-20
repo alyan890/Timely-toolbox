@@ -123,6 +123,18 @@ export function AppointmentForm() {
             </select>
           </div>
           <div className="sm:col-span-2">
+            <label htmlFor="location" className={labelClass}>Where is the vehicle? (address or area) *</label>
+            <input
+              id="location"
+              name="location"
+              className="field"
+              autoComplete="street-address"
+              placeholder="e.g. home address in Maricopa, or your business in Chandler"
+              required
+              maxLength={200}
+            />
+          </div>
+          <div className="sm:col-span-2">
             <label htmlFor="preferredDate" className={labelClass}>Preferred date</label>
             <input id="preferredDate" name="preferredDate" type="date" className="field" min={minDate} />
           </div>

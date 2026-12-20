@@ -14,12 +14,12 @@ export function ServiceArea() {
             id="service-area-heading"
             className="heading-display mt-3.5 text-[2.5rem] sm:text-5xl lg:text-[3.5rem]"
           >
-            Proudly Serving {business.city}, {business.state}
+            Mobile Repair Across {business.city} and Beyond
           </h2>
           <p className="mt-5 max-w-lg font-body text-base leading-7 text-muted-foreground">
-            Based in {business.city} and serving local drivers and businesses.
-            Outside the service area? Ask us. A travel fee of $
-            {business.pricing.travelFeePerMile} per mile applies.
+            Our mobile service comes to you across Maricopa, Casa Grande,
+            Chandler {business.serviceAreaNote}. Outside our primary areas, a
+            travel fee of ${business.pricing.travelFeePerMile} per mile applies.
           </p>
           <ul className="mt-6 flex flex-wrap gap-2.5">
             <li className="rounded-full border border-primary bg-primary px-3.5 py-2 font-body text-sm font-semibold text-white">

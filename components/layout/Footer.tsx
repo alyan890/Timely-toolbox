@@ -25,7 +25,7 @@ export function Footer() {
             />
           </Link>
           <p className="mt-5 max-w-xs font-body text-sm leading-6 text-white/70">
-            Appointment-based automotive repair and specialty services in{" "}
+            Mobile automotive repair and diagnostics, based in{" "}
             {business.city}, {business.state}.
           </p>
         </div>

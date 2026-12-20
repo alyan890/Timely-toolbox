@@ -44,12 +44,13 @@ export async function POST(request: Request) {
     vehicle: text(body.vehicle, 120),
     service: text(body.service, 100),
     preferredDate: text(body.preferredDate, 20),
+    location: text(body.location, 200),
     message: text(body.message, 2000)
   };
 
-  if (!data.name || !data.phone || !data.vehicle || !data.service) {
+  if (!data.name || !data.phone || !data.vehicle || !data.service || !data.location) {
     return NextResponse.json(
-      { error: "Please fill in your name, phone, vehicle and the service you need." },
+      { error: "Please fill in your name, phone, vehicle, location and the service you need." },
       { status: 400 }
     );
   }
@@ -73,6 +74,8 @@ export async function POST(request: Request) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         ...data,
+        // The email script prints `message`; put the service location first so it is always seen.
+        message: `Vehicle location: ${data.location}\n\n${data.message || "-"}`,
         secret: process.env.APPOINTMENT_WEBHOOK_SECRET ?? "",
         submittedAt: new Date().toISOString()
       }),

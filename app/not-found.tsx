@@ -6,7 +6,7 @@ export default function NotFound() {
     <main className="container-content py-20 sm:py-28">
       <p className="eyebrow">Page not found</p>
       <h1 className="heading-display mt-4 max-w-3xl text-5xl sm:text-7xl">
-        This page is still in the shop.
+        This page took a wrong turn.
       </h1>
       <p className="mt-6 max-w-2xl font-body text-lg leading-8 text-muted-foreground">
         The page you were looking for is not available yet. Head back to the

@@ -14,7 +14,7 @@ import { appointmentHref } from "@/data/navigation";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "The Timely Toolbox is an appointment-based automotive repair business in Maricopa, Arizona, offering one-on-one service, honest estimates and careful work."
+    "Meet Joshua Corona and The Timely Toolbox LLC: an independently owned mobile auto repair business in Maricopa, AZ. ASE certified, 25+ certifications, voted Top 3 in Maricopa."
 };
 
 const approach = [
@@ -25,12 +25,12 @@ const approach = [
   },
   {
     title: "Talk to Your Technician",
-    text: "No front counter and no hand-offs. You speak directly with the person working on your vehicle.",
+    text: "No service desk and no hand-offs. You deal directly with Joshua, the technician working on your vehicle.",
     Icon: ChatIcon
   },
   {
-    title: "Appointment-Based",
-    text: "Each vehicle gets dedicated time. Requests are reviewed personally and confirmed once availability is checked.",
+    title: "We Come to You",
+    text: "A mobile service by appointment: we bring the tools to your home, workplace or fleet yard and give each vehicle dedicated time.",
     Icon: CalendarCheckIcon
   },
   {
@@ -46,10 +46,10 @@ export default function AboutPage() {
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "About" }]}
         eyebrow="About The Timely Toolbox"
-        title="A Trusted Auto Repair Shop in Maricopa, AZ."
-        intro="The Timely Toolbox is an appointment-based automotive repair and specialty services business. Every vehicle gets one-on-one attention, honest communication and careful work."
+        title="Mobile Auto Repair You Can Trust in Maricopa, AZ."
+        intro="The Timely Toolbox LLC is an independently owned mobile automotive repair business focused on professional diagnostics, quality repairs and honest service."
         image="/images/owner-engine-work.webp"
-        imageAlt="The owner working on an engine with tools laid out on the fender"
+        imageAlt="Joshua Corona working on an engine with tools laid out on the fender"
       >
         <Link href={appointmentHref} className="button-primary group gap-2">
           Request an Appointment
@@ -63,8 +63,8 @@ export default function AboutPage() {
             <SectionHeading
               id="story-heading"
               align="left"
-              eyebrow="Our Story"
-              title="Personal Service, Done Right."
+              eyebrow="Meet the Owner"
+              title="Hi, I'm Joshua Corona."
             />
             <figure className="mt-8 max-w-md">
               <div className="relative aspect-[4/5] overflow-hidden rounded-[10px] bg-graphite">
@@ -84,18 +84,19 @@ export default function AboutPage() {
           <Reveal delay={100}>
             <div className="space-y-5 font-body text-base leading-8 text-muted-foreground">
               <p>
-                The Timely Toolbox was built around a simple idea: car repair should be clear, honest and personal.
-                Instead of a busy front counter, you work directly with the technician who diagnoses and repairs your
-                vehicle.
+                I own and run The Timely Toolbox LLC, an independently owned mobile automotive repair business based in
+                Maricopa, Arizona. Instead of a traditional shop, I bring professional diagnostics and repairs to you,
+                at your home, your workplace or your fleet yard.
               </p>
               <p>
-                Because the business is appointment-based, each vehicle gets proper, focused time. That means careful
-                diagnosis, clear explanations and repairs done right the first time.
+                My background is in technical training: I hold ASE credentials and more than 25 certifications,
+                including Ford and Lincoln dealer training. The Maricopa community has also voted The Timely Toolbox one
+                of the Top 3 auto repair businesses in town.
               </p>
               <p>
-                Alongside everyday repair and maintenance, The Timely Toolbox takes on fleet vehicles and specialty
-                work, from custom builds and fabrication to broken bolt extractions, plus motorcycles and tractors when
-                the schedule allows.
+                Every job starts with finding the real cause, explaining it clearly and giving you an estimate before
+                any work begins. Alongside everyday repairs, I work with fleet and commercial vehicles and take on
+                specialty work, from custom builds and fabrication to broken bolt extractions.
               </p>
             </div>
           </Reveal>

@@ -63,8 +63,8 @@ export function WhyChooseUs() {
                 {business.awards.title}
               </h3>
               <p className="mt-4 max-w-md pr-10 font-body text-base leading-7 text-white/75">
-                {business.awards.source}, two years in a row, and backed by ASE certification and Ford &amp;
-                Lincoln dealer training.
+                {business.awards.source}, two years in a row, and backed by ASE credentials, 25+ certifications,
+                Ford &amp; Lincoln dealer training and an A+ BBB rating.
               </p>
             </div>
           </div>
