@@ -11,13 +11,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/fleet-services",
     "/specialty-services",
     "/service-areas",
-    "/contact",
-    "/privacy"
+    "/contact"
   ];
 
   return pages.map((path) => ({
     url: `${business.domain}${path === "/" ? "" : path}`,
     changeFrequency: "monthly",
-    priority: path === "/" ? 1 : path === "/privacy" ? 0.2 : 0.7
+    priority: path === "/" ? 1 : 0.7
   }));
 }

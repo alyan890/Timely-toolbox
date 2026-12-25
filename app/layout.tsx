@@ -3,6 +3,7 @@ import { Barlow_Condensed, Inter } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { MobileActionBar } from "@/components/layout/MobileActionBar";
 import { Navbar } from "@/components/layout/Navbar";
+import { Analytics } from "@/components/seo/Analytics";
 import { LocalBusinessSchema } from "@/components/seo/LocalBusinessSchema";
 import { business } from "@/data/business";
 import "./globals.css";
@@ -61,6 +62,7 @@ export default function RootLayout({
         <Footer />
         <MobileActionBar />
         <LocalBusinessSchema />
+        <Analytics />
       </body>
     </html>
   );

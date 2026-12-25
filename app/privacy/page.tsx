@@ -32,7 +32,8 @@ const sections = [
   {
     title: "Website Basics",
     body: [
-      "Like most websites, our hosting provider may keep standard technical logs (such as browser type and pages visited) to keep the site secure and working."
+      "Like most websites, our hosting provider may keep standard technical logs (such as browser type and pages visited) to keep the site secure and working.",
+      "We use Google Analytics to understand how people use the site, such as which pages are visited and how often the Call, Text and request buttons are used. It uses cookies and similar technology, and Google processes this information for us. We do not send Google your name, contact details or the message you write in the request form."
     ]
   },
   {

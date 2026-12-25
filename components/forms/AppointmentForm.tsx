@@ -3,6 +3,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { InfoIcon } from "@/components/ui/Icons";
 import { serviceOptions } from "@/data/services";
+import { trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "sending" | "success" | "error";
 
@@ -45,6 +46,7 @@ export function AppointmentForm() {
 
       form.reset();
       setStatus("success");
+      trackEvent("generate_lead", { service: String(data.service ?? "") });
     } catch (error) {
       setStatus("error");
       setErrorMessage(error instanceof Error ? error.message : "Something went wrong. Please try again.");
