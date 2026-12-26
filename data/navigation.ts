@@ -13,3 +13,6 @@ export const mainNavigation: NavItem[] = [
 ];
 
 export const appointmentHref = "/contact#appointment";
+
+/** Opens the request form with "Fleet Services" already selected. */
+export const fleetRequestHref = "/contact?service=fleet#appointment";

@@ -5,10 +5,14 @@ import { appointmentHref } from "@/data/navigation";
 /** Dark closing call-to-action used at the bottom of inner pages. */
 export function CtaBand({
   title = "Ready to Get Back on the Road?",
-  text = "Send a request with your vehicle details. We'll check availability and confirm a time that works."
+  text = "Send a request with your vehicle details. We'll check availability and confirm a time that works.",
+  requestHref = appointmentHref,
+  requestLabel = "Request an Appointment"
 }: {
   title?: string;
   text?: string;
+  requestHref?: string;
+  requestLabel?: string;
 }) {
   const textHref = getTextHref();
   const callHref = getCallHref();
@@ -23,8 +27,8 @@ export function CtaBand({
           <p className="mt-4 font-body text-base leading-7 text-white/70">{text}</p>
         </div>
         <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
-          <Link href={appointmentHref} className="button-primary group gap-2">
-            Request an Appointment
+          <Link href={requestHref} className="button-primary group gap-2">
+            {requestLabel}
             <span className="transition-transform group-hover:translate-x-0.5" aria-hidden="true">→</span>
           </Link>
           {textHref ? (

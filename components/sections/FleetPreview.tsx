@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/ui/Reveal";
-import { appointmentHref } from "@/data/navigation";
+import { fleetRequestHref } from "@/data/navigation";
 import { fleetService } from "@/data/services";
 
 export function FleetPreview() {
@@ -34,7 +34,7 @@ export function FleetPreview() {
                 →
               </span>
             </Link>
-            <Link href={appointmentHref} className="button-on-dark">
+            <Link href={fleetRequestHref} className="button-on-dark">
               Talk About Your Fleet
             </Link>
           </div>

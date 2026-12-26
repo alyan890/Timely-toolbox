@@ -5,6 +5,8 @@ import { InfoIcon } from "@/components/ui/Icons";
 import { serviceOptions } from "@/data/services";
 import { trackEvent } from "@/lib/analytics";
 
+const FLEET_SERVICE = "Fleet Services";
+
 type Status = "idle" | "sending" | "success" | "error";
 
 function todayIso() {
@@ -18,10 +20,16 @@ export function AppointmentForm() {
   const [errorMessage, setErrorMessage] = useState("");
   const [startedAt, setStartedAt] = useState(0);
   const [minDate, setMinDate] = useState<string | undefined>(undefined);
+  const [service, setService] = useState("");
+  const isFleet = service === FLEET_SERVICE;
 
   useEffect(() => {
     setStartedAt(Date.now());
     setMinDate(todayIso());
+    // Fleet links open the form with the service already chosen.
+    if (new URLSearchParams(window.location.search).get("service") === "fleet") {
+      setService(FLEET_SERVICE);
+    }
   }, []);
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
@@ -45,6 +53,7 @@ export function AppointmentForm() {
       }
 
       form.reset();
+      setService("");
       setStatus("success");
       trackEvent("generate_lead", { service: String(data.service ?? "") });
     } catch (error) {
@@ -108,12 +117,14 @@ export function AppointmentForm() {
             <input id="email" name="email" type="email" className="field" autoComplete="email" maxLength={200} />
           </div>
           <div>
-            <label htmlFor="vehicle" className={labelClass}>Vehicle (year, make, model) *</label>
-            <input id="vehicle" name="vehicle" className="field" placeholder="e.g. 2018 Ford F-150" required maxLength={120} />
+            <label htmlFor="vehicle" className={labelClass}>
+              {isFleet ? "Vehicles (how many, what kind) *" : "Vehicle (year, make, model) *"}
+            </label>
+            <input id="vehicle" name="vehicle" className="field" placeholder={isFleet ? "e.g. 4 Ford Transit vans" : "e.g. 2018 Ford F-150"} required maxLength={120} />
           </div>
           <div>
             <label htmlFor="service" className={labelClass}>Service needed *</label>
-            <select id="service" name="service" className="field" required defaultValue="">
+            <select id="service" name="service" className="field" required value={service} onChange={(event) => setService(event.target.value)}>
               <option value="" disabled>
                 Choose a service
               </option>
@@ -125,7 +136,9 @@ export function AppointmentForm() {
             </select>
           </div>
           <div className="sm:col-span-2">
-            <label htmlFor="location" className={labelClass}>Where is the vehicle? (address or area) *</label>
+            <label htmlFor="location" className={labelClass}>
+              {isFleet ? "Where are the vehicles kept? (address or area) *" : "Where is the vehicle? (address or area) *"}
+            </label>
             <input
               id="location"
               name="location"
@@ -146,7 +159,11 @@ export function AppointmentForm() {
               id="message"
               name="message"
               className="field min-h-[100px] resize-y"
-              placeholder="Describe the symptoms, warning lights or work you need"
+              placeholder={
+                isFleet
+                  ? "Your business name, the work you need and the best times for service"
+                  : "Describe the symptoms, warning lights or work you need"
+              }
               maxLength={2000}
             />
           </div>
