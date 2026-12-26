@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { business } from "@/data/business";
+import { locations } from "@/data/locations";
 import { mainServices } from "@/data/services";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -11,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/fleet-services",
     "/specialty-services",
     "/service-areas",
+    ...locations.map((location) => location.href),
     "/contact"
   ];
 

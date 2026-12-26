@@ -1,6 +1,8 @@
+import Link from "next/link";
 import { PinIcon } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Reveal";
 import { business } from "@/data/business";
+import { locations } from "@/data/locations";
 
 export function ServiceArea() {
   const [primaryArea, ...otherAreas] = business.serviceAreas;
@@ -25,14 +27,26 @@ export function ServiceArea() {
             <li className="rounded-full border border-primary bg-primary px-3.5 py-2 font-body text-sm font-semibold text-white">
               {primaryArea}
             </li>
-            {otherAreas.map((area) => (
-              <li
-                key={area}
-                className="rounded-full border border-border bg-white px-3.5 py-2 font-body text-sm font-semibold text-foreground"
-              >
-                {area}
-              </li>
-            ))}
+            {otherAreas.map((area) => {
+              const location = locations.find((item) => item.area === area);
+              const className =
+                "block rounded-full border border-border bg-white px-3.5 py-2 font-body text-sm font-semibold text-foreground";
+
+              return (
+                <li key={area}>
+                  {location ? (
+                    <Link
+                      href={location.href}
+                      className={`${className} transition-colors hover:border-primary hover:text-primary`}
+                    >
+                      {area} <span aria-hidden="true">→</span>
+                    </Link>
+                  ) : (
+                    <span className={className}>{area}</span>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </Reveal>
 

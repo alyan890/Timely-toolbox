@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { business, getCallHref, getTextHref } from "@/data/business";
+import { locations } from "@/data/locations";
 import { appointmentHref, mainNavigation } from "@/data/navigation";
 import { mainServices } from "@/data/services";
 
@@ -35,7 +36,7 @@ export function Footer() {
             Explore
           </h2>
           <ul className="mt-4 space-y-2">
-            {[...mainNavigation, { label: "Service Areas", href: "/service-areas" }].map((item) => (
+            {[...mainNavigation, { label: "Service Areas", href: "/service-areas" }, ...locations.map((l) => ({ label: l.area, href: l.href }))].map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}

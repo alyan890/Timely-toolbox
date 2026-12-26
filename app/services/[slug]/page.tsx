@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { FaqSection } from "@/components/sections/FaqSection";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { AlertIcon, CheckIcon } from "@/components/ui/Icons";
@@ -9,6 +10,7 @@ import { PricingNote } from "@/components/ui/PricingNote";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceCard } from "@/components/ui/ServiceCard";
+import { serviceFaqs } from "@/data/faqs";
 import { appointmentHref } from "@/data/navigation";
 import { serviceDetails } from "@/data/serviceDetails";
 import { getMainService, mainServices } from "@/data/services";
@@ -100,6 +102,8 @@ export default async function ServicePage({ params }: Params) {
           </Reveal>
         </div>
       </section>
+
+      <FaqSection faqs={serviceFaqs[slug] ?? []} />
 
       <HowItWorks />
 
