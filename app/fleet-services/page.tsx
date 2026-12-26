@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { ArticlesSection } from "@/components/sections/ArticlesSection";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { ServiceSchema } from "@/components/seo/ServiceSchema";
 import { CtaBand } from "@/components/ui/CtaBand";
@@ -10,6 +11,7 @@ import { PricingNote } from "@/components/ui/PricingNote";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { getTextHref } from "@/data/business";
+import { getArticle } from "@/data/articles";
 import { fleetChecklist, fleetFaqs, fleetSteps, fleetVehicles, fleetWork } from "@/data/fleet";
 import { fleetRequestHref } from "@/data/navigation";
 import { fleetService } from "@/data/services";
@@ -21,6 +23,12 @@ export const metadata: Metadata = pageMeta({
     "On-site fleet maintenance, diagnostics and repair for work vans, trucks and company cars in Maricopa, Casa Grande and Chandler, AZ. We come to you.",
   path: "/fleet-services"
 });
+
+const fleetArticles = [
+  "fleet-maintenance-schedule-work-trucks",
+  "car-battery-life-arizona-heat",
+  "what-can-a-mobile-mechanic-fix"
+].flatMap((slug) => getArticle(slug) ?? []);
 
 export default function FleetServicesPage() {
   const textHref = getTextHref();
@@ -194,6 +202,8 @@ export default function FleetServicesPage() {
       </section>
 
       <FaqSection faqs={fleetFaqs} title="Fleet Questions" />
+
+      <ArticlesSection articles={fleetArticles} title="Helpful Reading" />
 
       <CtaBand
         title="Let's Talk About Your Fleet"

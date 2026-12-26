@@ -107,6 +107,255 @@ export const articles: Article[] = [
     )
   },
   {
+    slug: "what-can-a-mobile-mechanic-fix",
+    seoTitle: "What Can a Mobile Mechanic Fix?",
+    title: "What a Mobile Mechanic Can and Can't Fix",
+    description:
+      "A mobile mechanic can fix many common problems at your home or work, but not everything. See which jobs suit a mobile visit and which ones need a shop.",
+    answer:
+      "A mobile mechanic can handle most diagnostics, brakes, batteries, starters, alternators, electrical faults, maintenance and many engine and suspension repairs where the vehicle is parked. Wheel alignments, tire mounting, bodywork and jobs that need a lift, such as removing an engine, usually belong in a shop.",
+    topic: "Mobile repair",
+    image: "/images/real-brakes.webp",
+    imageAlt: "Brake rotor and caliper on a vehicle during a brake job",
+    published: "2026-12-26",
+    modified: "2026-12-26",
+    relatedServices: ["brake-services", "engine-repair", "suspension-steering", "mobile-oil-change"],
+    body: (
+      <>
+        <h2>Mobile or shop? A quick guide</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Job</th>
+              <th scope="col">Mobile visit?</th>
+              <th scope="col">Why</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Warning lights and diagnostics</td>
+              <td>Yes</td>
+              <td>The test equipment is portable</td>
+            </tr>
+            <tr>
+              <td>Battery, starter, alternator</td>
+              <td>Usually</td>
+              <td>The car doesn&apos;t need to run, but some are hard to reach</td>
+            </tr>
+            <tr>
+              <td>Brake pads and rotors</td>
+              <td>Usually</td>
+              <td>Needs flat, firm ground and room to work</td>
+            </tr>
+            <tr>
+              <td>Oil change and maintenance</td>
+              <td>Yes</td>
+              <td>Quick to do at home or work</td>
+            </tr>
+            <tr>
+              <td>Shocks, struts, steering parts</td>
+              <td>Often</td>
+              <td>Depends on the vehicle, and an alignment may follow</td>
+            </tr>
+            <tr>
+              <td>Leaks, sensors, misfires</td>
+              <td>Often</td>
+              <td>Depends on how much has to come apart</td>
+            </tr>
+            <tr>
+              <td>Wheel alignment, tire mounting</td>
+              <td>Usually not</td>
+              <td>Needs special machines</td>
+            </tr>
+            <tr>
+              <td>Engine or transmission removal</td>
+              <td>Usually not</td>
+              <td>Needs a lift and heavy equipment</td>
+            </tr>
+            <tr>
+              <td>Bodywork and paint</td>
+              <td>No</td>
+              <td>That&apos;s work for a body shop</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          This is a general guide. The same repair can be simple on one vehicle and a major job on another, so the year,
+          make, model and engine matter.
+        </p>
+
+        <h2>Jobs that suit a mobile visit best</h2>
+        <h3>The car won&apos;t start</h3>
+        <p>
+          This is where a mobile mechanic helps most. The{" "}
+          <Link href="/services/battery-starter-alternator">battery, starter and alternator</Link> can be tested where the
+          car sits, so you may not need a tow at all.
+        </p>
+        <h3>You don&apos;t know what&apos;s wrong</h3>
+        <p>
+          A <Link href="/services/automotive-diagnostics">mobile diagnosis</Link> finds the cause first. If the repair
+          turns out to need a shop, you&apos;ll know what to ask for and won&apos;t be guessing.
+        </p>
+        <h3>It isn&apos;t safe to drive</h3>
+        <p>
+          Grinding <Link href="/services/brake-services">brakes</Link> or loose steering shouldn&apos;t be driven to a shop.
+          Having it checked where it&apos;s parked is the safer choice.
+        </p>
+
+        <h2>What the mechanic needs from your location</h2>
+        <ul>
+          <li>Flat, firm ground such as concrete or asphalt. Gravel and slopes can make it unsafe to lift a vehicle.</li>
+          <li>Room to open the doors and hood and to work around the vehicle</li>
+          <li>Permission, if you rent or want the work done in an office lot or apartment complex</li>
+          <li>The keys, and a way to reach you to approve the estimate</li>
+        </ul>
+        <p>
+          In summer, a shaded spot or an early appointment makes the work safer for everyone.
+        </p>
+
+        <h2>When we&apos;ll tell you to use a shop</h2>
+        <p>
+          If a job needs equipment we can&apos;t bring, or it can&apos;t be done safely where the vehicle is, we&apos;ll say
+          so. You&apos;ll still know what&apos;s wrong, which makes it easier to compare quotes.
+        </p>
+
+        <h2>Not sure about your repair?</h2>
+        <p>
+          Send the year, make, model and engine, what the vehicle is doing and where it&apos;s parked. A photo or short
+          video helps. For prices, see our guide to{" "}
+          <Link href="/blog/mobile-mechanic-cost-arizona">what a mobile mechanic costs in Arizona</Link>.
+        </p>
+      </>
+    )
+  },
+  {
+    slug: "fleet-maintenance-schedule-work-trucks",
+    seoTitle: "Fleet Maintenance Schedule for Trucks",
+    title: "A Simple Fleet Maintenance Schedule for Work Trucks",
+    description:
+      "A simple fleet maintenance schedule for work trucks and vans in Arizona: what drivers check each week, what to check monthly and what to plan before summer.",
+    answer:
+      "Have drivers do a quick walk-around every week and check fluids and tire pressure every month. Follow each owner's manual for oil and other services, using the severe-duty schedule if your trucks tow, idle a lot or work in heat and dust. In Arizona, add a full check of batteries, cooling systems and tires before summer.",
+    topic: "Fleet care",
+    image: "/images/aftermarket-intake-install.webp",
+    imageAlt: "Engine bay of a diesel pickup truck with a red Banks intake installed",
+    published: "2026-12-26",
+    modified: "2026-12-26",
+    relatedServices: ["general-automotive-repair", "mobile-oil-change", "automotive-diagnostics"],
+    body: (
+      <>
+        <h2>The schedule at a glance</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">When</th>
+              <th scope="col">What to check</th>
+              <th scope="col">Who</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Every week</td>
+              <td>Lights, tires, leaks, warning lights, mirrors and wipers</td>
+              <td>Driver</td>
+            </tr>
+            <tr>
+              <td>Every month</td>
+              <td>Tire pressure when cold, oil level, coolant level, washer fluid</td>
+              <td>Driver or manager</td>
+            </tr>
+            <tr>
+              <td>Each oil service</td>
+              <td>Brakes, belts, hoses, air filter, battery terminals, steering and suspension</td>
+              <td>Mechanic</td>
+            </tr>
+            <tr>
+              <td>Before summer</td>
+              <td>Battery test, cooling system, belts, hoses, tires, air conditioning</td>
+              <td>Mechanic</td>
+            </tr>
+            <tr>
+              <td>Once a year</td>
+              <td>Full inspection, and a review of repair costs for each vehicle</td>
+              <td>Mechanic and manager</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          Use this as a starting point. The owner&apos;s manual for each vehicle always comes first. Some commercial
+          vehicles also have legal inspection and record rules, so check which ones apply to yours.
+        </p>
+
+        <h2>Normal or severe duty?</h2>
+        <p>
+          Many owner&apos;s manuals include two schedules. The severe one calls for more frequent service. Work trucks often
+          belong on it, because it usually covers conditions like these:
+        </p>
+        <ul>
+          <li>Towing or carrying heavy loads</li>
+          <li>Long periods of idling at job sites</li>
+          <li>Very hot weather</li>
+          <li>Dusty or unpaved roads</li>
+          <li>Lots of short trips</li>
+        </ul>
+        <p>
+          Idling matters because the engine is wearing while the mileage stays the same. If your trucks idle for hours,
+          track engine hours as well as miles if the vehicle shows them.
+        </p>
+
+        <h2>A two-minute check for drivers</h2>
+        <ol>
+          <li>Walk around the vehicle and look at all four tires.</li>
+          <li>Look underneath for fresh spots or drips.</li>
+          <li>Test the headlights, brake lights and turn signals.</li>
+          <li>Start it and note any warning lights that stay on.</li>
+          <li>Listen for new noises when you brake or turn.</li>
+          <li>Report problems the same day, even small ones.</li>
+        </ol>
+        <p>
+          The last step matters most. Drivers usually notice a problem first, so make it easy to report: one phone number,
+          one group chat or one shared form.
+        </p>
+
+        <h2>Before an Arizona summer</h2>
+        <p>
+          Heat is hard on batteries, tires, belts and cooling systems. Plan these checks for spring, before the first very
+          hot week. Our guide to <Link href="/blog/car-battery-life-arizona-heat">battery life in Arizona</Link> explains
+          why testing a battery at about two years old is worth it.
+        </p>
+
+        <h2>Keep one record for each vehicle</h2>
+        <p>A simple spreadsheet is enough for most small fleets. For each vehicle, keep:</p>
+        <ul>
+          <li>Year, make, model, engine, VIN and plate</li>
+          <li>Date and mileage of every service</li>
+          <li>What was found, what was fixed and what was put off</li>
+          <li>The cost of each repair</li>
+          <li>When the next service is due</li>
+        </ul>
+        <p>
+          After a year, you&apos;ll see which vehicles cost the most to keep. That makes it easier to decide when to repair
+          and when to replace.
+        </p>
+
+        <h2>Plan service around the work</h2>
+        <p>
+          Don&apos;t take every truck off the road at once. Stagger the services, and use the times when vehicles are
+          already parked. With <Link href="/fleet-services">mobile fleet service</Link>, the work happens at your yard,
+          business or job site, so nobody has to drop off a truck and find a ride back.
+        </p>
+
+        <h2>Want help setting it up?</h2>
+        <p>
+          Send us a list of your vehicles with the mileage and any known problems. We serve Maricopa, Casa Grande, Chandler
+          and nearby communities, whether you run one work truck or several.{" "}
+          <Link href="/contact?service=fleet#appointment">Request fleet service</Link> and we&apos;ll talk through what each
+          vehicle needs.
+        </p>
+      </>
+    )
+  },
+  {
     slug: "car-wont-start-clicking",
     seoTitle: "Car Won't Start, Just Clicks? Causes",
     title: "Car Won't Start and Just Clicks? What the Sound Means",
