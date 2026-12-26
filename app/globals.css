@@ -89,6 +89,58 @@
   }
 }
 
+/* ---------- Blog article text ---------- */
+@layer components {
+  .article-body {
+    @apply font-body text-base leading-8 text-graphite sm:text-[17px];
+  }
+
+  .article-body > * + * {
+    @apply mt-5;
+  }
+
+  .article-body h2 {
+    @apply mt-12 font-heading text-[2rem] font-extrabold uppercase italic leading-none text-foreground;
+  }
+
+  .article-body ul,
+  .article-body ol {
+    @apply space-y-2.5 pl-6;
+  }
+
+  .article-body ul {
+    @apply list-disc;
+  }
+
+  .article-body ol {
+    @apply list-decimal;
+  }
+
+  .article-body li::marker {
+    @apply font-bold text-primary;
+  }
+
+  .article-body strong {
+    @apply font-semibold text-foreground;
+  }
+
+  .article-body a {
+    @apply font-semibold text-primary underline underline-offset-4 hover:text-primary-hover;
+  }
+
+  .article-body table {
+    @apply w-full border-collapse text-left text-[15px] leading-6;
+  }
+
+  .article-body th {
+    @apply border-b-2 border-foreground py-3 pr-4 font-bold text-foreground;
+  }
+
+  .article-body td {
+    @apply border-b border-border py-3 pr-4 align-top;
+  }
+}
+
 /* ---------- Section-specific visual treatments ---------- */
 @layer components {
   /* Service cards: angled photo edge + red/blue sweep on hover */

@@ -9,13 +9,15 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceCard } from "@/components/ui/ServiceCard";
 import { appointmentHref } from "@/data/navigation";
-import { fleetService, mainServices, specialtyServices } from "@/data/services";
+import { fleetService, jobServices, mainServices, specialtyServices } from "@/data/services";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Automotive Services",
+export const metadata: Metadata = pageMeta({
+  title: "Mobile Auto Repair in Maricopa, AZ",
   description:
-    "Mobile engine repair, diagnostics, electrical, brakes, suspension and maintenance that comes to you in Maricopa, Casa Grande and Chandler, AZ."
-};
+    "Mobile auto repair that comes to you: diagnostics, engine, electrical, brakes, suspension and oil changes in Maricopa, Casa Grande and Chandler, AZ.",
+  path: "/services"
+});
 
 const moreServices = [
   {
@@ -40,7 +42,7 @@ export default function ServicesPage() {
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Services" }]}
         eyebrow="Our Services"
-        title="Complete Automotive Solutions"
+        title="Mobile Auto Repair in Maricopa, AZ"
         intro="Mobile service that comes to you: diagnosis first, then the right repair. Explore the services below or send a request describing what your vehicle is doing."
         image="/images/real-general-repair.webp"
         imageAlt="Technician working under the hood of a red Lincoln"
@@ -60,6 +62,14 @@ export default function ServicesPage() {
             {mainServices.map((service, index) => (
               <Reveal key={service.slug} className="h-full" delay={(index % 3) * 80}>
                 <ServiceCard service={service} index={index} />
+              </Reveal>
+            ))}
+          </div>
+          <h3 className="heading-display mt-16 text-center text-[2.25rem]">Often Booked on Their Own</h3>
+          <div className="mx-auto mt-8 grid max-w-[840px] gap-5 md:grid-cols-2">
+            {jobServices.map((service, index) => (
+              <Reveal key={service.slug} className="h-full">
+                <ServiceCard service={service} index={mainServices.length + index} />
               </Reveal>
             ))}
           </div>

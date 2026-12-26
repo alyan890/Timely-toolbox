@@ -6,11 +6,14 @@ import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { business } from "@/data/business";
 import { appointmentHref } from "@/data/navigation";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Service Areas",
-  description: `Mobile auto repair and diagnostics in Maricopa, Casa Grande and Chandler, AZ, with travel throughout Arizona for $${business.pricing.travelFeePerMile} per mile.`
-};
+export const metadata: Metadata = pageMeta({
+  title: "Mobile Mechanic Service Areas, Arizona",
+  description:
+    "The Timely Toolbox is a mobile mechanic serving Maricopa, Casa Grande and Chandler, AZ, with travel throughout Arizona for $1 per mile.",
+  path: "/service-areas"
+});
 
 export default function ServiceAreasPage() {
   const { pricing } = business;
@@ -20,7 +23,7 @@ export default function ServiceAreasPage() {
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Service Areas" }]}
         eyebrow="Service Areas"
-        title="Where We Work"
+        title="Mobile Mechanic Service Areas in Arizona"
         intro={`The Timely Toolbox is a mobile repair service based in ${business.city}. We come to drivers, families and businesses across Maricopa, Casa Grande, Chandler ${business.serviceAreaNote}.`}
       >
         <Link href={appointmentHref} className="button-primary group gap-2">

@@ -1,8 +1,15 @@
+import Image from "next/image";
 import Link from "next/link";
-import { PinIcon } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Reveal";
 import { business } from "@/data/business";
 import { locations } from "@/data/locations";
+
+/** Pin tips as a share of the map image (calculated from each city's coordinates). */
+const mapPins = [
+  { city: "Maricopa", left: "28.9%", top: "56.1%", primary: true, label: "" },
+  { city: "Chandler", left: "58.9%", top: "13.5%", primary: false, label: "left-full ml-1" },
+  { city: "Casa Grande", left: "71.1%", top: "87.1%", primary: false, label: "right-full mr-1" }
+];
 
 export function ServiceArea() {
   const [primaryArea, ...otherAreas] = business.serviceAreas;
@@ -51,21 +58,57 @@ export function ServiceArea() {
         </Reveal>
 
         <Reveal delay={120}>
-          <div className="relative mx-auto aspect-square w-full max-w-[440px]" aria-hidden="true">
-            <div className="absolute inset-0 rounded-full border border-dashed border-foreground/20" />
-            <div className="absolute inset-[16%] rounded-full border border-secondary/50 bg-secondary/[0.08]" />
-            <div className="absolute inset-[34%] rounded-full border-2 border-secondary bg-secondary/[0.16]" />
-            <PinIcon
-              size={34}
-              className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-full text-primary"
-            />
-            <p className="absolute left-1/2 top-[calc(50%+12px)] -translate-x-1/2 whitespace-nowrap font-heading text-[1.625rem] font-extrabold uppercase italic text-foreground">
-              {business.city}
-            </p>
-            <p className="absolute bottom-[4%] left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-border bg-white px-2.5 py-1 font-body text-xs text-muted-foreground">
-              Outside area: ${business.pricing.travelFeePerMile}/mile
-            </p>
-          </div>
+          <figure className="relative mx-auto w-full max-w-[540px]">
+            <div className="relative aspect-square overflow-hidden rounded-[10px] border border-border bg-white shadow-[0_18px_40px_rgb(23_23_23/0.14)]">
+              <Image
+                src="/images/service-area-map.webp"
+                alt="Map of our mobile mechanic service area: Maricopa, Casa Grande and Chandler, Arizona"
+                fill
+                sizes="(max-width: 640px) 100vw, 540px"
+                className="object-cover"
+              />
+              {mapPins.map((pin) => (
+                <div
+                  key={pin.city}
+                  aria-hidden="true"
+                  className={`absolute flex -translate-x-1/2 -translate-y-full flex-col items-center ${pin.primary ? "z-10" : ""}`}
+                  style={{ left: pin.left, top: pin.top }}
+                >
+                  <span
+                    className={`whitespace-nowrap rounded-md shadow-md ${
+                      pin.primary
+                        ? "bg-primary px-3 py-1.5 font-heading text-xl font-extrabold uppercase italic leading-none text-white sm:text-2xl"
+                        : `absolute top-0 ${pin.label} bg-white px-2 py-1 font-body text-xs font-bold text-foreground sm:text-sm`
+                    }`}
+                  >
+                    {pin.city}
+                  </span>
+                  <svg
+                    viewBox="0 0 24 32"
+                    className={`mt-1 drop-shadow-md ${pin.primary ? "w-9 text-primary sm:w-11" : "w-6 text-dark-surface sm:w-7"}`}
+                  >
+                    <path d="M12 0C5.4 0 0 5.3 0 11.9 0 20.5 12 32 12 32s12-11.5 12-20.1C24 5.3 18.6 0 12 0z" fill="currentColor" />
+                    <circle cx="12" cy="12" r="4.5" fill="white" />
+                  </svg>
+                </div>
+              ))}
+              <p className="absolute bottom-3 left-3 rounded-full bg-dark-surface px-3 py-1.5 font-body text-xs font-semibold text-white">
+                Outside area: ${business.pricing.travelFeePerMile}/mile
+              </p>
+            </div>
+            {/* This credit is required by the map's licence. */}
+            <figcaption className="mt-2 text-right font-body text-xs text-muted-foreground">
+              Map ©{" "}
+              <a
+                href="https://www.openstreetmap.org/copyright"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-2 hover:text-primary"
+              >
+                OpenStreetMap contributors
+              </a>
+            </figcaption>
+          </figure>
         </Reveal>
       </div>
     </section>

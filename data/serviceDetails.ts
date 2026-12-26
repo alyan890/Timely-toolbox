@@ -120,6 +120,43 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Filters, wipers and bulbs",
       "Multi-point inspections"
     ]
+  },
+  "mobile-oil-change": {
+    intro:
+      "Skip the line. We bring the oil change to your home or workplace in Maricopa, Casa Grande, Chandler and nearby communities, using the oil your engine calls for.",
+    signsTitle: "Good Times to Book",
+    signs: [
+      "Your oil-life reminder is on",
+      "You're close to the mileage in your owner's manual",
+      "You're planning a long trip",
+      "You bought a used car with no service history",
+      "Your work vehicles are due"
+    ],
+    work: [
+      "Drain and replace the engine oil",
+      "Replace the oil filter",
+      "Check for oil leaks",
+      "Look over fluids, belts and hoses",
+      "Tell you about anything that needs attention"
+    ]
+  },
+  "battery-starter-alternator": {
+    intro:
+      "Car won't start, or keeps needing a jump? We come to where it's parked, test the battery, starter and alternator, and replace the part that actually failed.",
+    signs: [
+      "Clicking when you turn the key",
+      "Slow cranking, especially in the morning",
+      "Battery light on while driving",
+      "Needs a jump-start again and again",
+      "Dim headlights at idle"
+    ],
+    work: [
+      "Battery and terminal testing",
+      "Starter and starter-circuit testing",
+      "Alternator and charging-system testing",
+      "Battery, starter and alternator replacement",
+      "Cable, ground and connection repair"
+    ]
   }
 };
 

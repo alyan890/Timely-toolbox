@@ -3,6 +3,7 @@ import { Barlow_Condensed, Inter } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { MobileActionBar } from "@/components/layout/MobileActionBar";
 import { Navbar } from "@/components/layout/Navbar";
+import { appointmentHref, mainNavigation } from "@/data/navigation";
 import { Analytics } from "@/components/seo/Analytics";
 import { LocalBusinessSchema } from "@/components/seo/LocalBusinessSchema";
 import { business } from "@/data/business";
@@ -11,7 +12,7 @@ import "./globals.css";
 const headingFont = Barlow_Condensed({
   variable: "--font-heading",
   subsets: ["latin"],
-  weight: ["600", "700", "800"],
+  weight: ["700", "800"],
   style: ["normal", "italic"],
   display: "swap"
 });
@@ -26,15 +27,15 @@ const bodyFont = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(business.domain),
   title: {
-    default: "The Timely Toolbox | Mobile Auto Repair & Diagnostics in Maricopa, AZ",
-    template: "%s | The Timely Toolbox LLC"
+    default: "Mobile Mechanic in Maricopa, AZ | The Timely Toolbox",
+    template: "%s | The Timely Toolbox"
   },
   description:
-    "Mobile automotive diagnostics and repair that comes to you in Maricopa, Casa Grande, Chandler and across Arizona. ASE certified, voted Top 3 in Maricopa.",
-  applicationName: "The Timely Toolbox LLC",
+    "ASE certified mobile mechanic in Maricopa, AZ. Diagnostics and auto repair at your home or work, also in Casa Grande and Chandler. Voted Top 3 in Maricopa.",
+  applicationName: "The Timely Toolbox",
   openGraph: {
     type: "website",
-    siteName: "The Timely Toolbox LLC",
+    siteName: "The Timely Toolbox",
     locale: "en_US"
   }
 };
@@ -55,7 +56,7 @@ export default function RootLayout({
         >
           Skip to content
         </a>
-        <Navbar />
+        <Navbar items={mainNavigation} appointmentHref={appointmentHref} />
         <div id="main-content" className="flex-1">
           {children}
         </div>

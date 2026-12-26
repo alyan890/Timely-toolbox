@@ -1,7 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { StripeDivider } from "@/components/ui/StripeDivider";
+import { absoluteUrl } from "@/lib/seo";
 
 export type Crumb = { label: string; href?: string };
 
@@ -19,6 +21,17 @@ type PageHeroProps = {
 export function PageHero({ eyebrow, title, intro, crumbs, image, imageAlt = "", children }: PageHeroProps) {
   return (
     <section className="relative overflow-hidden bg-white">
+      <JsonLd
+        data={{
+          "@type": "BreadcrumbList",
+          itemListElement: crumbs.map((crumb, index) => ({
+            "@type": "ListItem",
+            position: index + 1,
+            name: crumb.label,
+            ...(crumb.href ? { item: absoluteUrl(crumb.href) } : {})
+          }))
+        }}
+      />
       <div className={`grid ${image ? "lg:min-h-[480px] lg:grid-cols-[1.05fr_1fr]" : ""}`}>
         <div
           className={`container-content flex flex-col justify-center pb-14 pt-10 sm:pb-16 ${
@@ -44,7 +57,7 @@ export function PageHero({ eyebrow, title, intro, crumbs, image, imageAlt = "", 
             </ol>
           </nav>
           <p className="eyebrow mt-8">{eyebrow}</p>
-          <h1 className="heading-display mt-3 max-w-2xl text-[2.75rem] sm:text-6xl lg:text-[4.25rem]">{title}</h1>
+          <h1 className="heading-display mt-3 max-w-2xl text-[2.75rem] sm:text-6xl lg:text-[4rem]">{title}</h1>
           <div className="mt-5 max-w-xl font-body text-base leading-7 text-muted-foreground sm:text-lg sm:leading-8">
             {intro}
           </div>

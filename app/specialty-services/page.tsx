@@ -8,12 +8,14 @@ import { Reveal } from "@/components/ui/Reveal";
 import { appointmentHref } from "@/data/navigation";
 import { specialtyDetails } from "@/data/serviceDetails";
 import { specialtyServices } from "@/data/services";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Specialty Services",
+export const metadata: Metadata = pageMeta({
+  title: "Custom Builds, Welding & Motorcycles",
   description:
-    "Custom builds, aftermarket installations, welding and fabrication, broken bolt extractions, plus motorcycle and tractor repairs in Maricopa, Arizona."
-};
+    "Custom builds, aftermarket parts, welding and fabrication, broken bolt extraction, plus motorcycle and tractor repair in Maricopa, Arizona.",
+  path: "/specialty-services"
+});
 
 export default function SpecialtyServicesPage() {
   return (
@@ -21,7 +23,7 @@ export default function SpecialtyServicesPage() {
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Specialty Services" }]}
         eyebrow="Specialty Services"
-        title="Beyond Everyday Repair"
+        title="Custom Builds, Welding & Specialty Repair"
         intro="Custom projects, fabrication and specialty vehicles. Jump to a service below, or send a request describing your project."
       >
         <ul className="flex flex-wrap gap-2" aria-label="Jump to a specialty service">

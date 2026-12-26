@@ -54,16 +54,16 @@ export function Hero() {
 
       <div className="container-content relative flex min-h-[680px] items-center py-20 sm:min-h-[720px] lg:min-h-[calc(100vh-80px)] lg:py-24">
         <div className="max-w-xl">
-          <p className="eyebrow mb-5 flex items-center gap-2">
-            <PinIcon size={14} />
-            Mobile auto repair · Maricopa, AZ
-          </p>
-          <h1
-            id="hero-heading"
-            className="heading-display max-w-lg pr-2 text-6xl leading-[0.88] sm:text-7xl lg:text-8xl"
-          >
-            Precision service.
-            <span className="block text-primary">Personal attention.</span>
+          {/* One h1: the small line tells search engines what and where, the slogan is the design. */}
+          <h1 id="hero-heading">
+            <span className="eyebrow mb-5 flex items-center gap-2">
+              <PinIcon size={14} />
+              Mobile auto repair · Maricopa, AZ
+            </span>{" "}
+            <span className="heading-display block max-w-lg pr-2 text-6xl leading-[0.88] sm:text-7xl lg:text-8xl">
+              Precision service.
+              <span className="block text-primary">Personal attention.</span>
+            </span>
           </h1>
           <p className="mt-7 max-w-md font-body text-base leading-7 text-graphite sm:text-lg">
             Professional mobile diagnostics and repair that comes to you, across

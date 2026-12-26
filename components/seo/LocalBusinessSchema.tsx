@@ -1,5 +1,6 @@
+import { JsonLd } from "@/components/seo/JsonLd";
 import { business, toE164 } from "@/data/business";
-import { fleetService, mainServices, specialtyServices } from "@/data/services";
+import { fleetService, allServices, specialtyServices } from "@/data/services";
 
 /**
  * Structured data (schema.org JSON-LD) describing the business for Google
@@ -9,13 +10,12 @@ import { fleetService, mainServices, specialtyServices } from "@/data/services";
 export function LocalBusinessSchema() {
   const url = business.domain;
   const services = [
-    ...mainServices.map((s) => ({ name: s.title, url: `${url}${s.href}` })),
+    ...allServices.map((s) => ({ name: s.title, url: `${url}${s.href}` })),
     { name: "Mobile fleet and commercial vehicle maintenance", url: `${url}${fleetService.href}` },
     ...specialtyServices.map((s) => ({ name: s.title, url: `${url}/specialty-services#${s.slug}` }))
   ];
 
   const data = {
-    "@context": "https://schema.org",
     "@type": "AutoRepair",
     "@id": `${url}/#business`,
     name: business.name,
@@ -47,7 +47,7 @@ export function LocalBusinessSchema() {
       }
     ],
     award: [`${business.awards.title} (${business.awards.years}), ${business.awards.source}`],
-    knowsAbout: ["Mobile auto repair", "Automotive diagnostics", "Fleet maintenance", ...mainServices.map((s) => s.title)],
+    knowsAbout: ["Mobile mechanic", "Mobile auto repair", "Automotive diagnostics", "Fleet maintenance", ...allServices.map((s) => s.title)],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Mobile automotive services",
@@ -60,10 +60,18 @@ export function LocalBusinessSchema() {
   };
 
   return (
-    <script
-      type="application/ld+json"
-      // JSON-LD must be raw JSON; the content is built from our own data only.
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
-    />
+    <>
+      <JsonLd data={data} />
+      <JsonLd
+        data={{
+          "@type": "WebSite",
+          "@id": `${url}/#website`,
+          name: business.shortName,
+          alternateName: business.name,
+          url,
+          publisher: { "@id": `${url}/#business` }
+        }}
+      />
+    </>
   );
 }

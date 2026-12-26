@@ -4,6 +4,29 @@ export type Faq = { question: string; answer: string };
 
 const { laborRatePerHour, diagnosticsFrom } = business.pricing;
 
+/** Homepage questions about the business as a whole. */
+export const homeFaqs: Faq[] = [
+  {
+    question: "Is there a mobile mechanic in Maricopa, AZ?",
+    answer:
+      "Yes. The Timely Toolbox is a mobile mechanic based in Maricopa. We come to your home, workplace or job site, Tuesday to Saturday, 7 AM to 5 PM, by appointment."
+  },
+  {
+    question: "How much does a mobile mechanic cost in Maricopa?",
+    answer: `Our diagnostics start at $${diagnosticsFrom} and include a general inspection. Labor is $${laborRatePerHour} per hour. You get an estimate before any repair begins.`
+  },
+  {
+    question: "What can a mobile mechanic fix?",
+    answer:
+      "Many common jobs, including diagnostics, brakes, batteries, starters, electrical faults, suspension, engine repairs and maintenance. If a job needs equipment we can't bring to you, we'll tell you."
+  },
+  {
+    question: "Are you certified?",
+    answer:
+      "Yes. Owner Joshua Corona is ASE certified, holds 25+ technical certifications, and is Ford and Lincoln trained. The Maricopa community voted us a Top 3 automotive repair business in 2025 and 2026."
+  }
+];
+
 /**
  * Questions shown on each service page. Answers use only facts the owner has
  * confirmed plus general vehicle knowledge: no warranty, turnaround or
@@ -136,6 +159,50 @@ export const serviceFaqs: Record<string, Faq[]> = {
       question: "Do you maintain business vehicles?",
       answer:
         "Yes. We service fleet and commercial vehicles on-site at your location, including scheduled maintenance. See our Fleet Services page or send a request to get started."
+    }
+  ],
+  "mobile-oil-change": [
+    {
+      question: "Can you change my oil at home or at work?",
+      answer:
+        "Yes. We come to you for oil and filter changes, Tuesday to Saturday, 7 AM to 5 PM, by appointment. Make sure vehicle service is allowed where you're parked."
+    },
+    {
+      question: "How much does a mobile oil change cost?",
+      answer:
+        "It depends on your engine, because the type and amount of oil vary. Send your year, make, model and engine size, and we'll give you a price before the visit."
+    },
+    {
+      question: "Do you take the old oil with you?",
+      answer:
+        "Ask us when you book and we'll confirm how the used oil will be handled. Used oil should always be recycled, never poured out or put in the trash."
+    },
+    {
+      question: "Can you service several vehicles in one visit?",
+      answer:
+        "Tell us how many vehicles you have and where they are, and we'll plan the visit. For business vehicles, see our Fleet Services page."
+    }
+  ],
+  "battery-starter-alternator": [
+    {
+      question: "Can you replace a car battery at my home or work?",
+      answer:
+        "Yes. We come to you, test the battery first and replace it if it has failed. Send your vehicle's year, make, model and engine so we can confirm the right battery."
+    },
+    {
+      question: "How do I know if it's the battery or the alternator?",
+      answer:
+        "If the car starts with a jump but soon dies again, or the battery light is on while you drive, the alternator is a likely cause. If it only struggles to start, suspect the battery. A test confirms it."
+    },
+    {
+      question: "Can I drive with the battery light on?",
+      answer:
+        "Only as far as you need to reach a safe place. The light usually means the battery isn't being charged, so the car can stall once the battery runs down."
+    },
+    {
+      question: "How long do batteries last in Arizona?",
+      answer:
+        "Often around two to three years, because heat wears them out faster. Have yours tested once it's about two years old, then every year."
     }
   ]
 };

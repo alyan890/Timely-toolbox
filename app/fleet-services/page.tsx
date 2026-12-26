@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { FaqSection } from "@/components/sections/FaqSection";
+import { ServiceSchema } from "@/components/seo/ServiceSchema";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { CheckIcon } from "@/components/ui/Icons";
 import { PageHero } from "@/components/ui/PageHero";
@@ -12,12 +13,14 @@ import { getTextHref } from "@/data/business";
 import { fleetChecklist, fleetFaqs, fleetSteps, fleetVehicles, fleetWork } from "@/data/fleet";
 import { fleetRequestHref } from "@/data/navigation";
 import { fleetService } from "@/data/services";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Mobile Fleet Maintenance & Repair in Maricopa, AZ",
+export const metadata: Metadata = pageMeta({
+  title: "Mobile Fleet Maintenance, Maricopa AZ",
   description:
-    "On-site maintenance, diagnostics and repair for work vans, trucks and company cars in Maricopa, Casa Grande and Chandler, AZ. We come to your business or job site."
-};
+    "On-site fleet maintenance, diagnostics and repair for work vans, trucks and company cars in Maricopa, Casa Grande and Chandler, AZ. We come to you.",
+  path: "/fleet-services"
+});
 
 export default function FleetServicesPage() {
   const textHref = getTextHref();
@@ -26,10 +29,10 @@ export default function FleetServicesPage() {
     <main>
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Fleet Services" }]}
-        eyebrow="Fleet Services"
+        eyebrow="Keep your business moving"
         title={
           <>
-            Keep Your Business <span className="text-primary">Moving.</span>
+            Mobile Fleet Maintenance <span className="text-primary">in Maricopa, AZ</span>
           </>
         }
         intro={fleetService.description}
@@ -197,6 +200,12 @@ export default function FleetServicesPage() {
         text="Send a request with your fleet details and we'll get back to you to plan the next step."
         requestHref={fleetRequestHref}
         requestLabel="Request Fleet Service"
+      />
+      <ServiceSchema
+        name="Mobile fleet maintenance and repair"
+        serviceType="Fleet maintenance"
+        description={fleetService.description}
+        path="/fleet-services"
       />
     </main>
   );

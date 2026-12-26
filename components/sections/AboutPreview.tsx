@@ -43,7 +43,7 @@ export function AboutPreview() {
           id="about-preview-heading"
           className="heading-display mt-3.5 text-[2.5rem] sm:text-5xl lg:text-[3.5rem]"
         >
-          Mobile Auto Repair You Can Trust in Maricopa, AZ.
+          A Mobile Mechanic You Can Trust in Maricopa, AZ.
         </h2>
         <p className="mt-5 font-body text-base leading-7 text-muted-foreground">
           The Timely Toolbox LLC is an independently owned mobile repair

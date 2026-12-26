@@ -10,12 +10,14 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { business } from "@/data/business";
 import { appointmentHref } from "@/data/navigation";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "About Us",
+export const metadata: Metadata = pageMeta({
+  title: "Joshua Corona, ASE Certified Mechanic",
   description:
-    "Meet Joshua Corona and The Timely Toolbox LLC: an independently owned mobile auto repair business in Maricopa, AZ. ASE certified, 25+ certifications, voted Top 3 in Maricopa."
-};
+    "Meet Joshua Corona, owner of The Timely Toolbox: an ASE certified mobile mechanic in Maricopa, AZ with 25+ certifications, voted Top 3 by the community.",
+  path: "/about"
+});
 
 const approach = [
   {

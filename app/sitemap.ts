@@ -1,24 +1,28 @@
 import type { MetadataRoute } from "next";
-import { business } from "@/data/business";
+import { articles } from "@/data/articles";
 import { locations } from "@/data/locations";
-import { mainServices } from "@/data/services";
+import { allServices } from "@/data/services";
+import { absoluteUrl } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
     "/",
     "/about",
     "/services",
-    ...mainServices.map((service) => service.href),
+    ...allServices.map((service) => service.href),
     "/fleet-services",
     "/specialty-services",
     "/service-areas",
     ...locations.map((location) => location.href),
+    "/blog",
     "/contact"
   ];
 
-  return pages.map((path) => ({
-    url: `${business.domain}${path === "/" ? "" : path}`,
-    changeFrequency: "monthly",
-    priority: path === "/" ? 1 : 0.7
-  }));
+  return [
+    ...pages.map((path) => ({ url: absoluteUrl(path) })),
+    ...articles.map((article) => ({
+      url: absoluteUrl(`/blog/${article.slug}`),
+      lastModified: article.modified
+    }))
+  ];
 }

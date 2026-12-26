@@ -24,10 +24,22 @@ export function Analytics() {
     window.gtag("js", new Date());
     window.gtag("config", GA_MEASUREMENT_ID);
 
-    const script = document.createElement("script");
-    script.async = true;
-    script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
-    document.head.appendChild(script);
+    // The Google script is heavy, so load it on the first interaction or after a
+    // few seconds. Events recorded before then wait in dataLayer and are still sent.
+    const wakeEvents = ["pointerdown", "keydown", "scroll", "touchstart"] as const;
+    let loaded = false;
+    const load = () => {
+      if (loaded) return;
+      loaded = true;
+      window.clearTimeout(timer);
+      wakeEvents.forEach((name) => window.removeEventListener(name, load));
+      const script = document.createElement("script");
+      script.async = true;
+      script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+      document.head.appendChild(script);
+    };
+    const timer = window.setTimeout(load, 4000);
+    wakeEvents.forEach((name) => window.addEventListener(name, load, { once: true, passive: true }));
   }, []);
 
   useEffect(() => {

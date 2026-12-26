@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { HowItWorks } from "@/components/sections/HowItWorks";
+import { ServiceSchema } from "@/components/seo/ServiceSchema";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { CheckIcon } from "@/components/ui/Icons";
 import { PageHero } from "@/components/ui/PageHero";
@@ -14,6 +15,7 @@ import { getTextHref } from "@/data/business";
 import { getLocation, locations } from "@/data/locations";
 import { appointmentHref } from "@/data/navigation";
 import { mainServices } from "@/data/services";
+import { pageMeta } from "@/lib/seo";
 
 type Params = { params: Promise<{ city: string }> };
 
@@ -26,7 +28,12 @@ export const dynamicParams = false;
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const location = getLocation((await params).city);
   return location
-    ? { title: `Mobile Mechanic in ${location.area}`, description: location.metaDescription }
+    ? pageMeta({
+        title: `Mobile Mechanic in ${location.area}`,
+        description: location.metaDescription,
+        path: location.href,
+        image: { url: location.image, alt: location.imageAlt }
+      })
     : {};
 }
 
@@ -51,7 +58,7 @@ export default async function LocationPage({ params }: Params) {
           { label: location.city }
         ]}
         eyebrow={location.area}
-        title={`Mobile Mechanic in ${location.city}`}
+        title={`Mobile Mechanic in ${location.area}`}
         intro={location.intro}
         image={location.image}
         imageAlt={location.imageAlt}
@@ -139,6 +146,13 @@ export default async function LocationPage({ params }: Params) {
       <FaqSection faqs={location.faqs} title={`${location.city} Questions`} />
 
       <CtaBand />
+      <ServiceSchema
+        name={`Mobile mechanic in ${location.area}`}
+        serviceType="Mobile auto repair"
+        description={location.metaDescription}
+        path={location.href}
+        areas={[location.area]}
+      />
     </main>
   );
 }

@@ -85,7 +85,7 @@ export const locations: Location[] = [
     aboutTitle: "Car Care That Fits Your Day",
     about: [
       "Chandler is one of our primary service areas. You choose the place, home or work, and we confirm a time and bring the tools to you.",
-      "You deal with one person from start to finish. Owner Joshua Corona diagnoses the vehicle, explains what he found, and gives you an estimate before any repair begins. His dealer training covers Ford and Lincoln, from engine fundamentals to high-voltage systems."
+      "You deal with one person from start to finish. Owner Joshua Corona diagnoses the vehicle, explains what's wrong, and gives you an estimate before any repair begins. Joshua's dealer training covers Ford and Lincoln, from engine fundamentals to high-voltage systems."
     ],
     helpTitle: "Popular Times to Book",
     help: [

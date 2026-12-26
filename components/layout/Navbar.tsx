@@ -4,18 +4,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { appointmentHref, mainNavigation } from "@/data/navigation";
+import { Chevron, DesktopNav, isActivePath } from "@/components/layout/DesktopNav";
+import type { NavItem } from "@/data/navigation";
 
-function isActivePath(pathname: string, href: string) {
-  if (href === "/") {
-    return pathname === "/";
-  }
-
-  return pathname === href || pathname.startsWith(`${href}/`);
-}
-
-export function Navbar() {
+/** `items` comes from the server layout, so article text stays out of the browser bundle. */
+export function Navbar({ items, appointmentHref }: { items: NavItem[]; appointmentHref: string }) {
   const [isOpen, setIsOpen] = useState(false);
+  const [openGroup, setOpenGroup] = useState<string | null>(null);
   const pathname = usePathname();
 
   // Close the mobile menu after navigating and when Escape is pressed.
@@ -61,25 +56,8 @@ export function Navbar() {
           />
         </Link>
 
-        <div className="hidden items-center gap-6 lg:flex">
-          {mainNavigation.map((item) => {
-            const isActive = isActivePath(pathname, item.href);
-
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                aria-current={isActive ? "page" : undefined}
-                className={`relative py-2 font-body text-sm font-semibold transition-colors hover:text-primary ${
-                  isActive
-                    ? "text-primary after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:bg-primary"
-                    : "text-foreground"
-                }`}
-              >
-                {item.label}
-              </Link>
-            );
-          })}
+        <div className="hidden items-center gap-4 lg:flex xl:gap-6">
+          <DesktopNav items={items} pathname={pathname} />
           <Link href={appointmentHref} className="button-primary ml-1">
             Request an Appointment
           </Link>
@@ -108,21 +86,55 @@ export function Navbar() {
         className={`${isOpen ? "block" : "hidden"} max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-border bg-white lg:hidden`}
       >
         <div className="container-content flex flex-col gap-1 py-4">
-          {mainNavigation.map((item) => {
+          {items.map((item) => {
             const isActive = isActivePath(pathname, item.href);
+            const linkClass = `rounded-md px-3 py-3 font-body text-base font-semibold hover:bg-background hover:text-primary ${
+              isActive ? "bg-background text-primary" : "text-foreground"
+            }`;
+
+            if (!item.children) {
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  aria-current={pathname === item.href ? "page" : undefined}
+                  className={linkClass}
+                  onClick={() => setIsOpen(false)}
+                >
+                  {item.label}
+                </Link>
+              );
+            }
+
+            const isExpanded = openGroup === item.href;
+            const groupId = `mobile-${item.href.slice(1)}`;
 
             return (
-              <Link
-                key={item.href}
-                href={item.href}
-                aria-current={isActive ? "page" : undefined}
-                className={`rounded-md px-3 py-3 font-body text-base font-semibold hover:bg-background hover:text-primary ${
-                  isActive ? "bg-background text-primary" : "text-foreground"
-                }`}
-                onClick={() => setIsOpen(false)}
-              >
-                {item.label}
-              </Link>
+              <div key={item.href}>
+                <button
+                  type="button"
+                  aria-expanded={isExpanded}
+                  aria-controls={groupId}
+                  className={`${linkClass} flex w-full items-center justify-between text-left`}
+                  onClick={() => setOpenGroup(isExpanded ? null : item.href)}
+                >
+                  {item.label}
+                  <Chevron open={isExpanded} />
+                </button>
+                <ul id={groupId} className={`${isExpanded ? "block" : "hidden"} ml-3 border-l-2 border-primary py-1 pl-3`}>
+                  {item.children.map((child) => (
+                    <li key={child.label}>
+                      <Link
+                        href={child.href}
+                        className="block rounded-md px-3 py-2.5 font-body text-[15px] font-medium leading-5 text-graphite hover:bg-background hover:text-primary"
+                        onClick={() => setIsOpen(false)}
+                      >
+                        {child.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             );
           })}
           <Link

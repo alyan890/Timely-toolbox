@@ -18,7 +18,7 @@ export function DetailedServices() {
             id="detailed-services-heading"
             eyebrow="What We Fix"
             title="Professional Service for Every Vehicle"
-            intro="From a warning light to a full repair, every job starts with finding the real cause. Explore each service to see what's involved."
+            intro="Your mobile mechanic comes to you, and every job starts with finding the real cause. Explore each service to see what's involved."
           />
         </Reveal>
         <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">

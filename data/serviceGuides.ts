@@ -1,0 +1,133 @@
+/**
+ * Longer content for each service page: a symptom guide plus short sections.
+ * General vehicle knowledge and confirmed business facts only. No prices,
+ * warranties or turnaround times beyond data/business.ts.
+ */
+export type ServiceGuide = {
+  tableTitle: string;
+  rows: { symptom: string; cause: string; action: string }[];
+  sections: { title: string; text: string }[];
+};
+
+export const serviceGuides: Record<string, ServiceGuide> = {
+  "engine-repair": {
+    tableTitle: "Engine Symptoms and What They Can Mean",
+    rows: [
+      { symptom: "Flashing check-engine light, shaking", cause: "Active misfire from a coil, spark plug or injector", action: "Stop driving as soon as it's safe" },
+      { symptom: "Temperature gauge climbing", cause: "Low coolant, thermostat, water pump, fan or a leak", action: "Pull over and turn the engine off" },
+      { symptom: "Oil spots under the vehicle", cause: "Valve cover, oil pan or other worn gasket", action: "Check the oil level and book soon" },
+      { symptom: "Rough idle or stalling", cause: "Vacuum leak, dirty throttle body, fuel or sensor fault", action: "Book a diagnosis" },
+      { symptom: "Knocking or oil-pressure light", cause: "Low oil or internal wear", action: "Turn the engine off right away" }
+    ],
+    sections: [
+      { title: "How We Find the Cause", text: "We start with your description, then check stored codes, live engine data and the basics: oil, coolant, leaks and connections. Suspected parts are tested before they're replaced. You see what we found and get an estimate before any repair begins." },
+      { title: "What Can Be Done at Your Location", text: "Ignition, sensor, gasket, cooling-system and many fuel and air-intake repairs suit a mobile visit. Some jobs, such as removing an engine, need equipment that isn't practical in a driveway. If yours is one of them, we'll tell you." },
+      { title: "Repair or Replace?", text: "A major engine repair isn't always worth it. The vehicle's value, its mileage and its overall condition all matter. We'll explain what's wrong and your options, so the decision is yours to make with clear facts." }
+    ]
+  },
+  "automotive-diagnostics": {
+    tableTitle: "Dashboard Lights and What to Do",
+    rows: [
+      { symptom: "Check engine, flashing", cause: "A misfire that can damage the catalytic converter", action: "Stop driving as soon as it's safe" },
+      { symptom: "Check engine, steady", cause: "An emissions, fuel, ignition or sensor fault", action: "Book a diagnosis soon" },
+      { symptom: "Battery light", cause: "Charging fault, often the alternator, belt or wiring", action: "Avoid long drives; the car may stall" },
+      { symptom: "Red oil light", cause: "Low oil pressure or low oil", action: "Turn the engine off right away" },
+      { symptom: "ABS light", cause: "Wheel-speed sensor, wiring or ABS module", action: "Brake gently and have it checked" }
+    ],
+    sections: [
+      { title: "What a Mobile Diagnostic Includes", text: "We read the codes, review live data, test the suspected parts and circuits, and carry out a general inspection. Then we explain the cause in plain language and give you an estimate for the repair." },
+      { title: "Why It's More Than a Code Scan", text: "A code tells you which system noticed a problem. It doesn't always name the failed part. The same code can come from a bad sensor, a damaged wire or a vacuum leak, so testing comes before parts." },
+      { title: "How to Prepare for Your Visit", text: "Write down when the problem happens, which lights come on and any recent repairs. Please don't clear the codes or disconnect the battery first, because that can erase useful data." }
+    ]
+  },
+  "electrical-repair": {
+    tableTitle: "Electrical Symptoms and Likely Causes",
+    rows: [
+      { symptom: "Rapid clicking, won't start", cause: "Weak battery or poor cable connection", action: "Test the battery and connections" },
+      { symptom: "Single click, lights stay bright", cause: "Starter, solenoid or its wiring", action: "Test the starter circuit" },
+      { symptom: "Battery dead every few days", cause: "Aging battery or a parasitic drain", action: "Test the battery, then trace the drain" },
+      { symptom: "Same fuse keeps blowing", cause: "Short circuit or overloaded wiring", action: "Don't fit a larger fuse; have it traced" },
+      { symptom: "Lights dim or flicker", cause: "Charging fault, loose ground or bad connection", action: "Have the charging system checked" }
+    ],
+    sections: [
+      { title: "How We Trace a Fault", text: "Electrical repair is a process of elimination. We confirm the symptom, check power and ground, then follow the circuit until we reach the fault. That avoids replacing good parts and hoping the problem goes away." },
+      { title: "Repairs Made at the Source", text: "Damaged wires and corroded connectors are repaired where the fault is. A bypass or a bigger fuse can hide the symptom while the real problem gets worse, and it can start a fire." },
+      { title: "Trained on Modern Systems", text: "Owner Joshua Corona is ASE certified and completed Ford and Lincoln technical training, from engine fundamentals to high-voltage systems." }
+    ]
+  },
+  "brake-services": {
+    tableTitle: "Brake Noises and Symptoms Explained",
+    rows: [
+      { symptom: "High-pitched squeal", cause: "Pads near the end of their life, or dust and glazing", action: "Book an inspection soon" },
+      { symptom: "Grinding metal sound", cause: "Pads worn through to the metal", action: "Stop driving and have it checked" },
+      { symptom: "Pedal feels soft or sinks", cause: "Air in the lines, a fluid leak or a failing master cylinder", action: "Don't drive it" },
+      { symptom: "Shaking when you brake", cause: "Uneven rotor wear", action: "Book an inspection" },
+      { symptom: "Pulls to one side", cause: "Sticking caliper or uneven pad wear", action: "Have it checked soon" }
+    ],
+    sections: [
+      { title: "What We Check", text: "A brake inspection looks at pad thickness, rotor condition, calipers, hoses, lines and fluid. You'll hear what needs attention now and what can safely wait." },
+      { title: "Pads, Rotors or Both?", text: "Pads can sometimes be replaced on their own if the rotors are smooth and thick enough. If the rotors are too thin or damaged, new pads won't fix the problem and may wear out early." },
+      { title: "Brakes at Your Home or Work", text: "Many brake repairs can be done where the vehicle is parked, as long as the ground is flat and firm and there's room to work around it. That means you don't have to drive on unsafe brakes to reach a shop." }
+    ]
+  },
+  "suspension-steering": {
+    tableTitle: "Suspension and Steering Symptoms",
+    rows: [
+      { symptom: "Clunk over bumps", cause: "Sway-bar link, ball joint, bushing or strut mount", action: "Book an inspection" },
+      { symptom: "Steering feels loose", cause: "Worn tie rods, ball joints or steering parts", action: "Avoid driving until it's checked" },
+      { symptom: "Car bounces after a bump", cause: "Worn shocks or struts", action: "Book an inspection" },
+      { symptom: "Tires worn on one edge", cause: "Alignment, or worn parts that affect it", action: "Find the cause before buying tires" },
+      { symptom: "One corner sits low", cause: "Broken spring, failed strut or air-suspension fault", action: "Avoid driving until it's checked" }
+    ],
+    sections: [
+      { title: "How We Inspect It", text: "We check each joint, bushing and mount for play and look for leaks, cracks and broken springs. The noise often travels, so checking every part matters more than guessing from the sound." },
+      { title: "Will It Need an Alignment?", text: "Replacing parts such as tie rods, control arms or struts can change the wheel alignment. An alignment needs a special rack, so it's done at an alignment shop after the repair. We'll tell you if yours needs one." },
+      { title: "Why It Affects Your Tires and Brakes", text: "Worn suspension lets the tires bounce and scrub. That shortens tire life and can increase your stopping distance, especially on rough roads." }
+    ]
+  },
+  "general-automotive-repair": {
+    tableTitle: "Maintenance Items and Why They Matter",
+    rows: [
+      { symptom: "Engine oil and filter", cause: "Old oil protects less, especially in heat", action: "Follow your owner's manual" },
+      { symptom: "Coolant", cause: "Controls engine heat and prevents corrosion", action: "Check the level before summer" },
+      { symptom: "Belts and hoses", cause: "Heat makes rubber crack and swell", action: "Inspect at each service" },
+      { symptom: "Engine and cabin air filters", cause: "Dust clogs them sooner on dirt roads", action: "Check more often in dusty areas" },
+      { symptom: "Tires", cause: "Heat and low pressure raise the risk of a blowout", action: "Check pressure monthly, when cold" }
+    ],
+    sections: [
+      { title: "Maintenance for Arizona Driving", text: "Heat, dust and stop-and-go traffic are hard on a vehicle. Many owner's manuals list these as severe conditions and give a shorter service schedule for them. We can help you work out which schedule fits." },
+      { title: "Service Without the Waiting Room", text: "We come to your home or workplace, so routine service can happen while you get on with your day. While we're there, we can look at anything else that's been bothering you." },
+      { title: "Keep a Record", text: "Keep every receipt and note the mileage. A clear service history helps you spot what's due, and it helps when you sell the vehicle." }
+    ]
+  },
+  "mobile-oil-change": {
+    tableTitle: "When to Book an Oil Change",
+    rows: [
+      { symptom: "Oil-life reminder on the dash", cause: "The car estimates that the oil is near the end of its life", action: "Book a visit soon" },
+      { symptom: "Low level on the dipstick", cause: "The engine is burning or leaking oil", action: "Top it up and have it checked" },
+      { symptom: "Red oil light", cause: "Oil pressure is too low", action: "Turn the engine off right away" },
+      { symptom: "Oil spots where you park", cause: "Loose filter or drain plug, or a worn gasket", action: "Have the leak found" },
+      { symptom: "You don't know when it was last done", cause: "Missing service history", action: "Change it and start a record" }
+    ],
+    sections: [
+      { title: "What to Tell Us", text: "Send the year, make, model and engine size, and the mileage if you know it. The oil type and amount depend on the engine, so this lets us confirm the right oil and filter before the visit." },
+      { title: "How Often in Arizona?", text: "Your owner's manual has the right interval for your engine. Very hot weather, dust, towing and short trips can all count as severe use, which usually means changing the oil sooner." },
+      { title: "Where We Can Do It", text: "We need flat, firm ground and enough room to work safely. If you rent or want it done at work, check that vehicle service is allowed there first." }
+    ]
+  },
+  "battery-starter-alternator": {
+    tableTitle: "Battery, Starter or Alternator?",
+    rows: [
+      { symptom: "Slow cranking, dim lights", cause: "Battery, or corroded terminals", action: "Test the battery and clean connections" },
+      { symptom: "One click, bright lights", cause: "Starter or its wiring", action: "Test the starter circuit" },
+      { symptom: "Starts with a jump, then dies", cause: "Alternator or belt", action: "Test the charging system" },
+      { symptom: "Battery light while driving", cause: "Alternator, belt or charging wiring", action: "Head somewhere safe; it may stall" },
+      { symptom: "Dead after sitting overnight", cause: "Old battery or a parasitic drain", action: "Test the battery, then look for a drain" }
+    ],
+    sections: [
+      { title: "We Test Before We Replace", text: "A weak battery, a bad starter and a failing alternator can look alike. Testing all three, plus the cables between them, shows which part has failed. That way you don't buy a battery when you needed an alternator." },
+      { title: "You Don't Need a Tow", text: "The vehicle doesn't have to run for us to work on it. Tell us where it's parked, what happens when you turn the key and what the lights do, and we'll check availability." },
+      { title: "Batteries and Arizona Heat", text: "Heat shortens battery life. Once a battery is about two years old, have it tested, ideally before summer. Our battery guide explains the warning signs and how to make one last longer." }
+    ]
+  }
+};

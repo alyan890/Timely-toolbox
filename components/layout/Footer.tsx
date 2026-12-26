@@ -1,9 +1,29 @@
 import Image from "next/image";
 import Link from "next/link";
 import { business, getCallHref, getTextHref } from "@/data/business";
-import { locations } from "@/data/locations";
-import { appointmentHref, mainNavigation } from "@/data/navigation";
-import { mainServices } from "@/data/services";
+import { appointmentHref, areaLinks, articleLinks, serviceLinks } from "@/data/navigation";
+
+const footerGroups = [
+  { title: "Services", links: [...serviceLinks, { label: "All Services", href: "/services" }] },
+  {
+    title: "Service Areas",
+    links: [
+      ...areaLinks.map((area) => ({ ...area, label: `Mobile Mechanic ${area.label}` })),
+      { label: "All Service Areas", href: "/service-areas" }
+    ]
+  },
+  { title: "Car Care Blog", links: [...articleLinks, { label: "All Articles", href: "/blog" }] },
+  {
+    title: "Company",
+    links: [
+      { label: "Home", href: "/" },
+      { label: "About", href: "/about" },
+      { label: "Fleet Services", href: "/fleet-services" },
+      { label: "Contact", href: "/contact" },
+      { label: "Request an Appointment", href: appointmentHref }
+    ]
+  }
+];
 
 export function Footer() {
   const textHref = getTextHref();
@@ -12,7 +32,7 @@ export function Footer() {
 
   return (
     <footer className="bg-dark-surface text-white">
-      <div className="container-content grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4 lg:gap-12 lg:py-16">
+      <div className="container-content grid gap-10 pb-12 pt-14 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr] lg:pt-16">
         <div>
           <Link href="/" className="inline-block rounded-sm" aria-label="The Timely Toolbox home">
             {/* The logo file is black; invert it for the dark footer. */}
@@ -25,49 +45,16 @@ export function Footer() {
               className="h-20 w-auto object-contain invert"
             />
           </Link>
-          <p className="mt-5 max-w-xs font-body text-sm leading-6 text-white/70">
-            Mobile automotive repair and diagnostics, based in{" "}
-            {business.city}, {business.state}.
+          <p className="mt-5 max-w-md font-body text-sm leading-6 text-white/70">
+            ASE certified mobile mechanic based in {business.city}, {business.state}. We come to your home, work or job
+            site in Maricopa, Casa Grande, Chandler {business.serviceAreaNote}.
+          </p>
+          <p className="mt-3 max-w-md font-body text-sm leading-6 text-white/70">
+            {business.awards.title}, {business.awards.years}.
           </p>
         </div>
 
-        <nav aria-label="Footer navigation">
-          <h2 className="font-heading text-lg font-bold uppercase italic tracking-wide text-white">
-            Explore
-          </h2>
-          <ul className="mt-4 space-y-2">
-            {[...mainNavigation, { label: "Service Areas", href: "/service-areas" }, ...locations.map((l) => ({ label: l.area, href: l.href }))].map((item) => (
-              <li key={item.href}>
-                <Link
-                  href={item.href}
-                  className="font-body text-sm text-white/75 transition-colors hover:text-white"
-                >
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
-        <nav aria-label="Service links">
-          <h2 className="font-heading text-lg font-bold uppercase italic tracking-wide text-white">
-            Services
-          </h2>
-          <ul className="mt-4 space-y-2">
-            {mainServices.map((service) => (
-              <li key={service.href}>
-                <Link
-                  href={service.href}
-                  className="font-body text-sm text-white/75 transition-colors hover:text-white"
-                >
-                  {service.title}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
-        <div>
+        <div className="lg:justify-self-end">
           <h2 className="font-heading text-lg font-bold uppercase italic tracking-wide text-white">
             Get in Touch
           </h2>
@@ -120,6 +107,28 @@ export function Footer() {
               ))}
             </ul>
           ) : null}
+        </div>
+      </div>
+
+      <div className="border-t border-white/10">
+        <div className="container-content grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[1fr_0.8fr_1.5fr_0.8fr]">
+          {footerGroups.map((group) => (
+            <nav key={group.title} aria-label={`${group.title} links`}>
+              <h2 className="font-heading text-lg font-bold uppercase italic tracking-wide text-white">{group.title}</h2>
+              <ul className="mt-4 space-y-2.5">
+                {group.links.map((item) => (
+                  <li key={item.label}>
+                    <Link
+                      href={item.href}
+                      className="font-body text-sm leading-5 text-white/75 transition-colors hover:text-white"
+                    >
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
         </div>
       </div>
 

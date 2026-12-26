@@ -94,6 +94,35 @@ export const mainServices: MainService[] = [
   }
 ];
 
+/**
+ * Single jobs people often search for and book on their own. They have full
+ * service pages but stay out of the six main cards and the request form.
+ */
+export const jobServices: MainService[] = [
+  {
+    slug: "mobile-oil-change",
+    title: "Mobile Oil Change",
+    shortTitle: "Oil Change",
+    href: "/services/mobile-oil-change",
+    image: "/images/owner-engine-work.webp",
+    imageAlt: "Joshua Corona working on an engine",
+    tags: ["Oil & filter", "At home or work", "By appointment"],
+    description: "Oil and filter changes at your home or workplace, without the waiting room."
+  },
+  {
+    slug: "battery-starter-alternator",
+    title: "Battery, Starter & Alternator",
+    shortTitle: "Battery & Starting",
+    href: "/services/battery-starter-alternator",
+    image: "/images/real-electrical.webp",
+    imageAlt: "Vehicle wiring harness opened up for electrical repair",
+    tags: ["No-starts", "Dead batteries", "Charging faults"],
+    description: "Car won't start? We test the battery, starter and alternator where it's parked, then replace the part that failed."
+  }
+];
+
+export const allServices: MainService[] = [...mainServices, ...jobServices];
+
 export const fleetService = {
   title: "Fleet Services & Maintenance Management",
   href: "/fleet-services",
@@ -174,8 +203,8 @@ export const specialtyServices: SpecialtyService[] = [
   }
 ];
 
-export function getMainService(slug: string) {
-  return mainServices.find((service) => service.slug === slug);
+export function getService(slug: string) {
+  return allServices.find((service) => service.slug === slug);
 }
 
 /** Options for the appointment form's "service needed" field. */

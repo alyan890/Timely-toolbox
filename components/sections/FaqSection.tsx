@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/seo/JsonLd";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import type { Faq } from "@/data/faqs";
@@ -5,7 +6,6 @@ import type { Faq } from "@/data/faqs";
 /** Questions with the answers always visible, plus matching FAQPage structured data. */
 export function FaqSection({ faqs, title = "Common Questions" }: { faqs: Faq[]; title?: string }) {
   const schema = {
-    "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: faqs.map((faq) => ({
       "@type": "Question",
@@ -37,11 +37,7 @@ export function FaqSection({ faqs, title = "Common Questions" }: { faqs: Faq[]; 
           ))}
         </div>
       </div>
-      <script
-        type="application/ld+json"
-        // Built from our own data only.
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }}
-      />
+      <JsonLd data={schema} />
     </section>
   );
 }

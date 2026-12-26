@@ -28,7 +28,7 @@ export function ContactSection({ isPage = false }: { isPage?: boolean }) {
             id="contact-heading"
             as={isPage ? "h1" : "h2"}
             eyebrow="Get in Touch"
-            title="Request an Appointment"
+            title={isPage ? "Book a Mobile Mechanic in Maricopa, AZ" : "Request an Appointment"}
             intro="The fastest way to reach us is a text. Prefer a form? Send a request and we'll get back to you."
           />
         </Reveal>
