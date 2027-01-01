@@ -15,7 +15,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata: Metadata = pageMeta({
   title: "Mobile Auto Repair in Maricopa, AZ",
   description:
-    "Mobile auto repair that comes to you: diagnostics, engine, electrical, brakes, suspension and oil changes in Maricopa, Casa Grande and Chandler, AZ.",
+    "Mobile auto repair that comes to you: diagnostics, engine, electrical, brakes, suspension and maintenance in Maricopa, Casa Grande and Chandler, AZ.",
   path: "/services"
 });
 
@@ -65,8 +65,8 @@ export default function ServicesPage() {
               </Reveal>
             ))}
           </div>
-          <h3 className="heading-display mt-16 text-center text-[2.25rem]">Often Booked on Their Own</h3>
-          <div className="mx-auto mt-8 grid max-w-[840px] gap-5 md:grid-cols-2">
+          <h3 className="heading-display mt-16 text-center text-[2.25rem]">Car Won&apos;t Start?</h3>
+          <div className="mx-auto mt-8 grid max-w-[420px] gap-5">
             {jobServices.map((service, index) => (
               <Reveal key={service.slug} className="h-full">
                 <ServiceCard service={service} index={mainServices.length + index} />

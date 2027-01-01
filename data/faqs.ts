@@ -143,12 +143,7 @@ export const serviceFaqs: Record<string, Faq[]> = {
     {
       question: "Do you offer mobile oil changes?",
       answer:
-        "Yes. Oil and filter changes are part of our mobile maintenance service, and we can come to your home or workplace. Include your vehicle's year, make, model and engine in the request."
-    },
-    {
-      question: "How often should I change my oil?",
-      answer:
-        "Follow the schedule in your owner's manual. Many manufacturers recommend more frequent changes for severe use, such as very hot weather, towing, dusty roads or lots of short trips."
+        "Not as a visit on their own. If we're already coming to you for another repair, ask when you book and we may be able to change the oil during the same visit."
     },
     {
       question: "How should I prepare my car for Arizona heat?",
@@ -159,28 +154,6 @@ export const serviceFaqs: Record<string, Faq[]> = {
       question: "Do you maintain business vehicles?",
       answer:
         "Yes. We service fleet and commercial vehicles on-site at your location, including scheduled maintenance. See our Fleet Services page or send a request to get started."
-    }
-  ],
-  "mobile-oil-change": [
-    {
-      question: "Can you change my oil at home or at work?",
-      answer:
-        "Yes. We come to you for oil and filter changes, Tuesday to Saturday, 7 AM to 5 PM, by appointment. Make sure vehicle service is allowed where you're parked."
-    },
-    {
-      question: "How much does a mobile oil change cost?",
-      answer:
-        "It depends on your engine, because the type and amount of oil vary. Send your year, make, model and engine size, and we'll give you a price before the visit."
-    },
-    {
-      question: "Do you take the old oil with you?",
-      answer:
-        "Ask us when you book and we'll confirm how the used oil will be handled. Used oil should always be recycled, never poured out or put in the trash."
-    },
-    {
-      question: "Can you service several vehicles in one visit?",
-      answer:
-        "Tell us how many vehicles you have and where they are, and we'll plan the visit. For business vehicles, see our Fleet Services page."
     }
   ],
   "battery-starter-alternator": [

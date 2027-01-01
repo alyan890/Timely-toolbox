@@ -46,13 +46,6 @@ export const serviceSeo: Record<string, { title: string; h1: string; description
       "Fluids, belts, hoses, filters, inspections and everyday repairs at your home or work in Maricopa, Casa Grande and Chandler, AZ. ASE certified mechanic.",
     serviceType: "Mobile vehicle maintenance and repair"
   },
-  "mobile-oil-change": {
-    title: "Mobile Oil Change in Maricopa, AZ",
-    h1: "Mobile Oil Change in Maricopa, AZ",
-    description:
-      "Mobile oil change at your home or work in Maricopa, Casa Grande and Chandler, AZ. The right oil and filter for your engine, with no waiting room.",
-    serviceType: "Mobile oil change"
-  },
   "battery-starter-alternator": {
     title: "Car Battery & Alternator Repair, Maricopa",
     h1: "Mobile Battery, Starter & Alternator Repair",

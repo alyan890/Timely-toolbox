@@ -13,6 +13,12 @@ const nextConfig = {
         has: [{ type: "host", value: "timelytoolbox.vercel.app" }],
         destination: "https://www.thetimelytoolbox.com/:path*",
         permanent: true
+      },
+      // The owner no longer offers oil changes as a service on their own.
+      {
+        source: "/services/mobile-oil-change",
+        destination: "/services/general-automotive-repair",
+        permanent: true
       }
     ];
   }

@@ -107,37 +107,17 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Regular maintenance is the easiest way to avoid big repair bills. From routine service to everyday repairs, your vehicle gets careful, consistent attention that keeps it reliable.",
     signsTitle: "Good Times to Book",
     signs: [
-      "Due for an oil change or service",
+      "Due for a maintenance check",
       "Maintenance reminder on the dash",
       "Fluid spots under the vehicle",
       "Squealing belts or worn wipers",
       "Before a road trip"
     ],
     work: [
-      "Oil and filter changes",
       "Fluid checks and services",
       "Belts and hoses",
-      "Filters, wipers and bulbs",
+      "Air and cabin filters, wipers and bulbs",
       "Multi-point inspections"
-    ]
-  },
-  "mobile-oil-change": {
-    intro:
-      "Skip the line. We bring the oil change to your home or workplace in Maricopa, Casa Grande, Chandler and nearby communities, using the oil your engine calls for.",
-    signsTitle: "Good Times to Book",
-    signs: [
-      "Your oil-life reminder is on",
-      "You're close to the mileage in your owner's manual",
-      "You're planning a long trip",
-      "You bought a used car with no service history",
-      "Your work vehicles are due"
-    ],
-    work: [
-      "Drain and replace the engine oil",
-      "Replace the oil filter",
-      "Check for oil leaks",
-      "Look over fluids, belts and hoses",
-      "Tell you about anything that needs attention"
     ]
   },
   "battery-starter-alternator": {

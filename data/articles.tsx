@@ -119,7 +119,7 @@ export const articles: Article[] = [
     imageAlt: "Brake rotor and caliper on a vehicle during a brake job",
     published: "2026-12-26",
     modified: "2026-12-26",
-    relatedServices: ["brake-services", "engine-repair", "suspension-steering", "mobile-oil-change"],
+    relatedServices: ["brake-services", "engine-repair", "suspension-steering", "battery-starter-alternator"],
     body: (
       <>
         <h2>Mobile or shop? A quick guide</h2>
@@ -148,9 +148,9 @@ export const articles: Article[] = [
               <td>Needs flat, firm ground and room to work</td>
             </tr>
             <tr>
-              <td>Oil change and maintenance</td>
+              <td>Filters, belts, hoses and fluid checks</td>
               <td>Yes</td>
-              <td>Quick to do at home or work</td>
+              <td>Few tools needed, done where you park</td>
             </tr>
             <tr>
               <td>Shocks, struts, steering parts</td>
@@ -241,7 +241,7 @@ export const articles: Article[] = [
     imageAlt: "Engine bay of a diesel pickup truck with a red Banks intake installed",
     published: "2026-12-26",
     modified: "2026-12-26",
-    relatedServices: ["general-automotive-repair", "mobile-oil-change", "automotive-diagnostics"],
+    relatedServices: ["general-automotive-repair", "brake-services", "automotive-diagnostics"],
     body: (
       <>
         <h2>The schedule at a glance</h2>
@@ -456,7 +456,7 @@ export const articles: Article[] = [
     imageAlt: "Gloved hands working on an engine during a repair",
     published: "2026-12-26",
     modified: "2026-12-26",
-    relatedServices: ["battery-starter-alternator", "electrical-repair", "general-automotive-repair", "mobile-oil-change"],
+    relatedServices: ["battery-starter-alternator", "electrical-repair", "general-automotive-repair"],
     body: (
       <>
         <h2>Why batteries die sooner here</h2>
@@ -799,8 +799,8 @@ export const articles: Article[] = [
           {diagnosticsFrom}, labor is ${laborRatePerHour} per hour, and you get an estimate before any repair begins.
         </p>
         <p>
-          The best time to find a mechanic is before you need one. Start with something small, such as an{" "}
-          <Link href="/services/mobile-oil-change">oil change</Link> or an inspection, and see how they treat you.
+          The best time to find a mechanic is before you need one. Start with something small, such as an inspection or a{" "}
+          <Link href="/services/general-automotive-repair">maintenance check</Link>, and see how they treat you.
         </p>
       </>
     )

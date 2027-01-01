@@ -25,8 +25,7 @@ import { pageMeta } from "@/lib/seo";
 const closestServices: Record<string, string[]> = {
   "engine-repair": ["automotive-diagnostics"],
   "electrical-repair": ["battery-starter-alternator", "automotive-diagnostics"],
-  "general-automotive-repair": ["mobile-oil-change", "brake-services"],
-  "mobile-oil-change": ["general-automotive-repair", "brake-services"],
+  "general-automotive-repair": ["brake-services", "automotive-diagnostics"],
   "battery-starter-alternator": ["electrical-repair", "automotive-diagnostics"]
 };
 

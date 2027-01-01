@@ -12,7 +12,7 @@ export const fleetVehicles = ["Work vans", "Pickup trucks", "Company cars", "Ser
 export const fleetWork: { title: string; text: string; href: string }[] = [
   {
     title: "Preventive Maintenance",
-    text: "Oil and filter changes, fluids, belts, hoses and inspections, planned around your workday.",
+    text: "Fluid checks, filters, belts, hoses and inspections, planned around your workday.",
     href: "/services/general-automotive-repair"
   },
   {

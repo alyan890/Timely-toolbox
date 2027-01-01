@@ -88,7 +88,7 @@ export const mainServices: MainService[] = [
     href: "/services/general-automotive-repair",
     image: "/images/real-general-repair.webp",
     imageAlt: "Technician working under the hood of a red Lincoln",
-    tags: ["Oil & fluids", "Belts & hoses", "Inspections"],
+    tags: ["Fluids & filters", "Belts & hoses", "Inspections"],
     description:
       "Everyday maintenance and repairs that keep your vehicle reliable and on the road."
   }
@@ -99,16 +99,6 @@ export const mainServices: MainService[] = [
  * service pages but stay out of the six main cards and the request form.
  */
 export const jobServices: MainService[] = [
-  {
-    slug: "mobile-oil-change",
-    title: "Mobile Oil Change",
-    shortTitle: "Oil Change",
-    href: "/services/mobile-oil-change",
-    image: "/images/owner-engine-work.webp",
-    imageAlt: "Joshua Corona working on an engine",
-    tags: ["Oil & filter", "At home or work", "By appointment"],
-    description: "Oil and filter changes at your home or workplace, without the waiting room."
-  },
   {
     slug: "battery-starter-alternator",
     title: "Battery, Starter & Alternator",

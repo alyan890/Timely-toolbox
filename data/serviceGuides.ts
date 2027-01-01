@@ -88,7 +88,7 @@ export const serviceGuides: Record<string, ServiceGuide> = {
   "general-automotive-repair": {
     tableTitle: "Maintenance Items and Why They Matter",
     rows: [
-      { symptom: "Engine oil and filter", cause: "Old oil protects less, especially in heat", action: "Follow your owner's manual" },
+      { symptom: "Engine oil and filter", cause: "Old oil protects less, especially in heat", action: "Check the level monthly" },
       { symptom: "Coolant", cause: "Controls engine heat and prevents corrosion", action: "Check the level before summer" },
       { symptom: "Belts and hoses", cause: "Heat makes rubber crack and swell", action: "Inspect at each service" },
       { symptom: "Engine and cabin air filters", cause: "Dust clogs them sooner on dirt roads", action: "Check more often in dusty areas" },
@@ -98,21 +98,6 @@ export const serviceGuides: Record<string, ServiceGuide> = {
       { title: "Maintenance for Arizona Driving", text: "Heat, dust and stop-and-go traffic are hard on a vehicle. Many owner's manuals list these as severe conditions and give a shorter service schedule for them. We can help you work out which schedule fits." },
       { title: "Service Without the Waiting Room", text: "We come to your home or workplace, so routine service can happen while you get on with your day. While we're there, we can look at anything else that's been bothering you." },
       { title: "Keep a Record", text: "Keep every receipt and note the mileage. A clear service history helps you spot what's due, and it helps when you sell the vehicle." }
-    ]
-  },
-  "mobile-oil-change": {
-    tableTitle: "When to Book an Oil Change",
-    rows: [
-      { symptom: "Oil-life reminder on the dash", cause: "The car estimates that the oil is near the end of its life", action: "Book a visit soon" },
-      { symptom: "Low level on the dipstick", cause: "The engine is burning or leaking oil", action: "Top it up and have it checked" },
-      { symptom: "Red oil light", cause: "Oil pressure is too low", action: "Turn the engine off right away" },
-      { symptom: "Oil spots where you park", cause: "Loose filter or drain plug, or a worn gasket", action: "Have the leak found" },
-      { symptom: "You don't know when it was last done", cause: "Missing service history", action: "Change it and start a record" }
-    ],
-    sections: [
-      { title: "What to Tell Us", text: "Send the year, make, model and engine size, and the mileage if you know it. The oil type and amount depend on the engine, so this lets us confirm the right oil and filter before the visit." },
-      { title: "How Often in Arizona?", text: "Your owner's manual has the right interval for your engine. Very hot weather, dust, towing and short trips can all count as severe use, which usually means changing the oil sooner." },
-      { title: "Where We Can Do It", text: "We need flat, firm ground and enough room to work safely. If you rent or want it done at work, check that vehicle service is allowed there first." }
     ]
   },
   "battery-starter-alternator": {
