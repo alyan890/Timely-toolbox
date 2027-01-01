@@ -37,24 +37,77 @@ export const locations: Location[] = [
     city: "Casa Grande",
     area: "Casa Grande, AZ",
     href: "/service-areas/casa-grande-az",
-    metaDescription: `Mobile mechanic serving Casa Grande, AZ. Diagnostics from $${diagnosticsFrom}, engine, electrical and brake repair, and fleet service at your home, job site or business.`,
+    metaDescription: `ASE certified mobile mechanic for Casa Grande, AZ. No-starts, diagnostics from $${diagnosticsFrom}, brakes and work truck repair at your home, job site or business.`,
     intro:
       "Car or work truck down in Casa Grande? We bring diagnostics and repair to your home, job site or business, so you can skip the tow and the waiting room.",
     image: "/images/owner-at-work.webp",
     imageAlt: "Joshua Corona, owner of The Timely Toolbox, at work on a vehicle",
     aboutTitle: "Repairs Where Your Vehicle Is",
     about: [
-      "The Timely Toolbox is based in Maricopa, and Casa Grande is one of our primary service areas. Owner Joshua Corona is ASE certified and Ford and Lincoln trained, and you talk directly with him about your vehicle.",
-      "We work on everyday cars and trucks as well as business vehicles. Tractor and motorcycle repairs are also available, depending on the schedule."
+      "The Timely Toolbox is based in Maricopa, and Casa Grande is one of our primary service areas. Owner Joshua Corona is ASE certified and Ford and Lincoln trained, and you talk directly with the person working on your vehicle.",
+      "We work on everyday cars and trucks as well as business vehicles. Tractor and motorcycle repairs are also available, depending on the schedule.",
+      "You get an estimate before any repair begins. If your vehicle needs something we can't do where it's parked, we'll tell you."
     ],
     helpTitle: "Good Reasons to Call",
     help: [
       "A vehicle that won't start or isn't safe to drive",
       "Work trucks that need service without leaving the job",
       "Warning lights that need a real diagnosis",
+      "A check before a long drive to Phoenix or Tucson",
       "A tractor that needs repair, when the schedule allows"
     ],
-    services: ["automotive-diagnostics", "electrical-repair", "engine-repair"],
+    services: [
+      "automotive-diagnostics",
+      "electrical-repair",
+      "engine-repair",
+      "brake-services",
+      "general-automotive-repair",
+      "suspension-steering"
+    ],
+    guide: {
+      tableTitle: "Is It Safe to Drive?",
+      rows: [
+        {
+          symptom: "Won't start at home or on the job",
+          cause: "Battery, starter, alternator, wiring or fuel supply",
+          action: "Leave it parked. We can test it there"
+        },
+        {
+          symptom: "Running hot on the highway",
+          cause: "Low coolant, a leak, a worn water pump or a fan fault",
+          action: "Pull over safely and turn the engine off"
+        },
+        {
+          symptom: "Battery light comes on while driving",
+          cause: "The alternator, its belt or the charging wiring",
+          action: "Head somewhere safe; it may stall"
+        },
+        {
+          symptom: "Weak acceleration after dusty driving",
+          cause: "A clogged air filter, or a sensor or fuel problem",
+          action: "Check the filter, then book a diagnosis"
+        },
+        {
+          symptom: "Truck pulls or shakes when braking",
+          cause: "Worn pads, a sticking caliper or damaged rotors",
+          action: "Stop towing and have it checked soon"
+        }
+      ],
+      sections: [
+        {
+          title: "Broken Down on I-10 or I-8?",
+          text: "A highway shoulder isn't a safe place for a repair. If you're in danger, call 911. Otherwise, have the vehicle towed to your home, work or another safe place, then send us the location. We work by appointment, not as an emergency roadside service."
+        },
+        {
+          title: "Dust, Heat and Long Drives",
+          text: "Dusty roads can clog air and cabin filters sooner, and heat is hard on batteries, coolant and tires. If you drive to Phoenix or Tucson often, have the fluids, belts, hoses, battery and brakes checked before summer."
+        },
+        {
+          title: "Work Trucks and Farm Vehicles",
+          text: "Tell us how many vehicles you have, where they're parked and what each one needs. We can look at more than one in a visit when time allows. Tractor work depends on the schedule, so send the make, model and problem first."
+        }
+      ]
+    },
     articles: ["fleet-maintenance-schedule-work-trucks", "car-wont-start-clicking", "mobile-mechanic-cost-arizona"],
     faqs: [
       {
@@ -70,6 +123,16 @@ export const locations: Location[] = [
         question: "Can you service work trucks and fleets in Casa Grande?",
         answer:
           "Yes. We handle maintenance, diagnostics and repairs for business and commercial vehicles at your location, so they spend less time off the job."
+      },
+      {
+        question: "My car won't start in Casa Grande. Do I need a tow?",
+        answer:
+          "Often not. If it's parked somewhere safe with room to work, we can test the battery, starter and alternator there. Tell us if it clicks, cranks or stays silent when you turn the key."
+      },
+      {
+        question: "Do cars in Casa Grande need an emissions test?",
+        answer:
+          "Casa Grande isn't in the Phoenix testing area listed in state law. But the state says people who regularly commute into the Phoenix or Tucson areas for work or school need the test too. Your registration renewal notice tells you if one is due."
       },
       {
         question: "Do you repair tractors in Casa Grande?",
