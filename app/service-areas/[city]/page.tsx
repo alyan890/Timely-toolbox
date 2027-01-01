@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ArticlesSection } from "@/components/sections/ArticlesSection";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { HowItWorks } from "@/components/sections/HowItWorks";
+import { ServiceGuideSection } from "@/components/sections/ServiceGuideSection";
 import { ServiceSchema } from "@/components/seo/ServiceSchema";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { CheckIcon } from "@/components/ui/Icons";
@@ -11,6 +13,7 @@ import { PricingNote } from "@/components/ui/PricingNote";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceCard } from "@/components/ui/ServiceCard";
+import { getArticle } from "@/data/articles";
 import { getTextHref } from "@/data/business";
 import { getLocation, locations } from "@/data/locations";
 import { appointmentHref } from "@/data/navigation";
@@ -45,6 +48,7 @@ export default async function LocationPage({ params }: Params) {
   }
 
   const textHref = getTextHref();
+  const articles = location.articles.flatMap((slug) => getArticle(slug) ?? []);
   const services = mainServices
     .filter((service) => location.services.includes(service.slug))
     .sort((a, b) => location.services.indexOf(a.slug) - location.services.indexOf(b.slug));
@@ -114,7 +118,12 @@ export default async function LocationPage({ params }: Params) {
         </div>
       </section>
 
-      <section aria-labelledby="area-services-heading" className="bg-white py-20 sm:py-24">
+      {location.guide ? <ServiceGuideSection guide={location.guide} serviceName={`Mobile mechanic in ${location.city}`} /> : null}
+
+      <section
+        aria-labelledby="area-services-heading"
+        className={`py-20 sm:py-24 ${location.guide ? "bg-background" : "bg-white"}`}
+      >
         <div className="container-content">
           <Reveal>
             <SectionHeading
@@ -124,9 +133,9 @@ export default async function LocationPage({ params }: Params) {
             />
           </Reveal>
           <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-            {services.map((service) => (
+            {services.map((service, index) => (
               <Reveal key={service.slug} className="h-full">
-                <ServiceCard service={service} index={mainServices.indexOf(service)} />
+                <ServiceCard service={service} index={index} />
               </Reveal>
             ))}
           </div>
@@ -144,6 +153,8 @@ export default async function LocationPage({ params }: Params) {
       <HowItWorks />
 
       <FaqSection faqs={location.faqs} title={`${location.city} Questions`} />
+
+      <ArticlesSection articles={articles} title="Helpful Reading" />
 
       <CtaBand />
       <ServiceSchema

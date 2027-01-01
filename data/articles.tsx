@@ -528,6 +528,123 @@ export const articles: Article[] = [
     )
   },
   {
+    slug: "arizona-emissions-test-check-engine-light",
+    seoTitle: "Check-Engine Light & AZ Emissions Test",
+    title: "Will a Check-Engine Light Fail an Arizona Emissions Test?",
+    description:
+      "1996 and newer cars can't pass an Arizona emissions test with the check-engine light on. See who needs a test, why clearing the code backfires and what to do.",
+    answer:
+      "Yes. Arizona's emissions program says 1996 and newer vehicles can't pass with the check-engine light on. Clearing the code just before the test often doesn't help, because the car can be rejected until its self-checks finish. Find and fix the cause first, then drive normally before you test.",
+    topic: "Diagnostics",
+    image: "/images/owner-engine-work.webp",
+    imageAlt: "Joshua Corona, owner of The Timely Toolbox, working on an engine",
+    published: "2027-01-01",
+    modified: "2027-01-01",
+    relatedServices: ["automotive-diagnostics", "engine-repair", "electrical-repair"],
+    body: (
+      <>
+        <h2>Who needs an emissions test in Arizona?</h2>
+        <p>
+          The <a href="https://www.myazcar.com/faqs">state emissions program</a> covers the greater Phoenix and Tucson
+          areas. It also applies to people who regularly commute into those areas for work or school.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Vehicle</th>
+              <th scope="col">What the state says</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Model year 1966 and older</td>
+              <td>Not on the list of vehicles that need a test</td>
+            </tr>
+            <tr>
+              <td>1967 and newer, more than 5 years old</td>
+              <td>Test required, including diesel, flex-fuel and hybrid vehicles</td>
+            </tr>
+            <tr>
+              <td>Newer vehicles</td>
+              <td>Exempt for the first 5 years of registration</td>
+            </tr>
+            <tr>
+              <td>1981 and newer light-duty, not diesel</td>
+              <td>Usually every 2 years</td>
+            </tr>
+            <tr>
+              <td>1980 and older, and most vehicles in Tucson</td>
+              <td>Every year</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          Your registration renewal notice tells you if a test is due. Chandler is part of the Phoenix area and has{" "}
+          <a href="https://www.myazcar.com/locations-phoenix">state test stations</a>. If you live near the edge of the
+          area, such as in Maricopa or Casa Grande, use the state&apos;s{" "}
+          <a href="https://www.myazcar.com/exemptions">zip code look-up</a> to check.
+        </p>
+
+        <h2>Why the light means you can&apos;t pass</h2>
+        <p>
+          On most cars from 1996 on, the inspector plugs into the car&apos;s computer. The same computer turns on the
+          check-engine light when a reading is out of range. The{" "}
+          <a href="https://www.myazcar.com/obd-check-engine-light">official guidance</a> is clear: these vehicles cannot
+          pass while the light is on, even if the car drives normally.
+        </p>
+
+        <h2>Why clearing the code can backfire</h2>
+        <p>
+          Your car runs self-checks called readiness monitors. Clearing codes or disconnecting the battery resets them,
+          and they need time and the right driving conditions to finish. Arizona will turn a car away if too many are not
+          ready:
+        </p>
+        <ul>
+          <li>
+            <strong>1996 to 2000 models:</strong> more than two monitors not ready
+          </li>
+          <li>
+            <strong>2001 and newer:</strong> more than one monitor not ready
+          </li>
+        </ul>
+        <p>If the fault is still there, the light usually comes back anyway.</p>
+
+        <h2>What to do before your test</h2>
+        <ol>
+          <li>Check the date on your renewal notice and leave time for a repair.</li>
+          <li>Tighten the gas cap. A loose one can turn the light on.</li>
+          <li>
+            If the light stays on, get a <Link href="/services/automotive-diagnostics">real diagnosis</Link>, not only a
+            code scan. <Link href="/blog/check-engine-light-diagnosis">See the difference</Link>.
+          </li>
+          <li>Fix the cause before you clear anything.</li>
+          <li>After the repair, drive normally for several days on both city streets and the highway.</li>
+          <li>Ask for the readiness monitors to be checked before you go.</li>
+        </ol>
+        <p>
+          If the light is flashing, don&apos;t drive to the test. It usually means a misfire that can damage the catalytic
+          converter.
+        </p>
+
+        <h2>Already failed?</h2>
+        <p>
+          Keep the report the station gives you and share it with your mechanic. It shows what the test found. The state
+          also has a <a href="https://azdeq.gov/vvrp-faqs">repair program</a> that may help some owners with the cost.
+          Check with them before you pay for work, because it has its own rules about where repairs are done.
+        </p>
+
+        <h2>How we can help</h2>
+        <p>
+          We come to your home or workplace in Maricopa, Casa Grande and{" "}
+          <Link href="/service-areas/chandler-az">Chandler</Link> to find out why the light is on. Diagnostics start at $
+          {diagnosticsFrom} and include a general inspection, and you get an estimate before any repair. We don&apos;t
+          perform the state emissions test, and no mechanic can promise a pass.
+        </p>
+        <p>Rules can change. We checked the state&apos;s pages on January 1, 2027.</p>
+      </>
+    )
+  },
+  {
     slug: "check-engine-light-diagnosis",
     seoTitle: "Check-Engine Light: Scan or Diagnosis?",
     title: "Check-Engine Light On? Code Scan vs. Full Diagnosis",
@@ -593,7 +710,8 @@ export const articles: Article[] = [
         <h2>Don&apos;t clear the code before your appointment</h2>
         <p>
           Clearing codes or disconnecting the battery can erase the data that helps find the fault. It also resets the
-          car&apos;s self-checks, which can cause trouble if you have an emissions test coming up.
+          car&apos;s self-checks, which can cause trouble if you have an{" "}
+          <Link href="/blog/arizona-emissions-test-check-engine-light">Arizona emissions test</Link> coming up.
         </p>
 
         <h2>What to write down</h2>
