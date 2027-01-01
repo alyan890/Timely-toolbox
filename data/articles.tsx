@@ -356,6 +356,166 @@ export const articles: Article[] = [
     )
   },
   {
+    slug: "battery-starter-or-alternator",
+    seoTitle: "Battery, Starter or Alternator? Signs",
+    title: "Is It the Battery, Starter or Alternator? How to Tell",
+    description:
+      "Bad battery, starter or alternator? Compare the signs, see what a jump-start tells you, and learn two simple voltage checks before you pay for a new part.",
+    answer:
+      "If the car cranks slowly or clicks fast, suspect the battery. If it clicks once and the lights stay bright, suspect the starter. If it starts with a jump but dies soon after, or the battery light is on while you drive, suspect the alternator. Loose or corroded cables can copy all three, so test before you buy a part.",
+    topic: "Troubleshooting",
+    image: "/images/real-general-repair.webp",
+    imageAlt: "Technician working under the hood of a red Lincoln",
+    published: "2027-01-01",
+    modified: "2027-01-01",
+    relatedServices: ["battery-starter-alternator", "electrical-repair", "automotive-diagnostics"],
+    body: (
+      <>
+        <h2>What each part does</h2>
+        <ul>
+          <li>
+            <strong>Battery:</strong> stores the power that starts the car.
+          </li>
+          <li>
+            <strong>Starter:</strong> the electric motor that turns the engine over when you turn the key.
+          </li>
+          <li>
+            <strong>Alternator:</strong> recharges the battery and runs the electrics while the engine is on.
+          </li>
+        </ul>
+
+        <h2>Compare the signs</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">What you notice</th>
+              <th scope="col">Most likely</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Slow cranking, worst in the morning</td>
+              <td>Battery</td>
+            </tr>
+            <tr>
+              <td>Fast clicking and dim lights</td>
+              <td>Battery or its cables</td>
+            </tr>
+            <tr>
+              <td>One click, lights stay bright</td>
+              <td>Starter or its wiring</td>
+            </tr>
+            <tr>
+              <td>Starts sometimes, and other times does nothing</td>
+              <td>Starter, its wiring or a loose connection</td>
+            </tr>
+            <tr>
+              <td>Grinding when you turn the key</td>
+              <td>Starter gear or flywheel teeth. Stop trying to start it</td>
+            </tr>
+            <tr>
+              <td>Battery light on while driving</td>
+              <td>Alternator, its belt or the charging wiring</td>
+            </tr>
+            <tr>
+              <td>Lights dim at idle and brighten when you rev</td>
+              <td>Alternator, belt or a weak battery</td>
+            </tr>
+            <tr>
+              <td>A new battery keeps going flat</td>
+              <td>Alternator, or something drawing power while parked</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          Want more on the sounds? See <Link href="/blog/car-wont-start-clicking">what the clicking means</Link>.
+        </p>
+
+        <h2>What a jump-start tells you</h2>
+        <ul>
+          <li>
+            <strong>It starts and keeps running:</strong> the battery was low. It may be worn out, or a light may have been
+            left on.
+          </li>
+          <li>
+            <strong>It starts, then dies soon after:</strong> the alternator may not be charging.
+          </li>
+          <li>
+            <strong>It still only clicks once:</strong> look at the starter, its wiring or the cable connections.
+          </li>
+        </ul>
+        <p>
+          Follow the steps in your owner&apos;s manual, and never jump a battery that is cracked, leaking or swollen.
+        </p>
+
+        <h2>Two voltage checks</h2>
+        <p>
+          If you have a multimeter and feel comfortable using it, set it to DC volts and touch the red lead to the positive
+          terminal and the black lead to the negative. This is for regular 12-volt batteries only. Stay away from orange
+          high-voltage cables on hybrids and electric cars, and keep hands, hair and sleeves clear of moving belts and
+          fans.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">When</th>
+              <th scope="col">Typical reading</th>
+              <th scope="col">If it&apos;s lower</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Engine off for a few hours</td>
+              <td>About 12.4 to 12.6 volts</td>
+              <td>The battery is low or wearing out</td>
+            </tr>
+            <tr>
+              <td>Engine running</td>
+              <td>About 13.7 to 14.7 volts</td>
+              <td>The alternator, belt or wiring may not be charging it</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          These are guides, not a final answer. Some newer cars change their charging voltage on purpose, and a weak battery
+          can still show a good number until it&apos;s put under load.
+        </p>
+
+        <h2>Don&apos;t unplug the battery while the engine is running</h2>
+        <p>
+          You may hear this old trick for testing an alternator. Don&apos;t do it. It can cause a voltage spike that damages
+          the car&apos;s electronics.
+        </p>
+
+        <h2>Can you keep driving?</h2>
+        <ul>
+          <li>
+            <strong>Battery light on:</strong> only as far as a safe place. The car can stall when the battery runs down.
+          </li>
+          <li>
+            <strong>Weak battery:</strong> it may run fine, then leave you stuck at the next stop.
+          </li>
+          <li>
+            <strong>Bad starter:</strong> once the engine is running it usually drives normally, but it may not start again
+            after you turn it off.
+          </li>
+        </ul>
+
+        <h2>Why it&apos;s worth testing all three</h2>
+        <p>
+          These parts depend on each other. A bad alternator can drain a good battery, and a corroded cable can make a good
+          starter look dead. In Arizona, <Link href="/blog/car-battery-life-arizona-heat">heat wears batteries out early</Link>,
+          so the battery is a common cause, but not the only one.
+        </p>
+        <p>
+          We can <Link href="/services/battery-starter-alternator">test the battery, starter and alternator</Link> where your
+          car is parked in Maricopa, Casa Grande and Chandler. Diagnostics start at ${diagnosticsFrom}, and you get an
+          estimate before any repair. Tell us what you heard, what the lights did and how old the battery is.
+        </p>
+      </>
+    )
+  },
+  {
     slug: "car-wont-start-clicking",
     seoTitle: "Car Won't Start, Just Clicks? Causes",
     title: "Car Won't Start and Just Clicks? What the Sound Means",
@@ -424,7 +584,8 @@ export const articles: Article[] = [
         </p>
         <p>
           If the vehicle starts, don&apos;t assume it&apos;s fixed. The battery may be worn out, or the alternator may not
-          be charging it. If it dies again soon after, have both tested.
+          be charging it. Here&apos;s{" "}
+          <Link href="/blog/battery-starter-or-alternator">how to tell which part is at fault</Link>.
         </p>
 
         <h2>Stuck in the Arizona heat?</h2>
@@ -512,7 +673,8 @@ export const articles: Article[] = [
         <h2>When it isn&apos;t the battery</h2>
         <p>
           If a new battery keeps going flat, something else is wrong. The alternator may not be charging it, or something
-          may be drawing power while the vehicle is parked. Replacing the battery again won&apos;t fix either one.
+          may be drawing power while the vehicle is parked. Replacing the battery again won&apos;t fix either one. See{" "}
+          <Link href="/blog/battery-starter-or-alternator">how to tell the battery, starter and alternator apart</Link>.
         </p>
         <p>
           A full <Link href="/services/battery-starter-alternator">starting and charging test</Link> checks the battery, alternator,
