@@ -155,6 +155,25 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Transmission rebuilds",
       "Cars, trucks and fleet vehicles"
     ]
+  },
+  "pre-purchase-inspection": {
+    intro:
+      "Found a used car you like? Before you pay, have a mechanic look at it. We go to where it's being sold in Maricopa, Casa Grande or Chandler, check it over and tell you what we found.",
+    signsTitle: "Book One When",
+    signs: [
+      "You're buying from a private seller",
+      "The car has high miles or no service records",
+      "A warning light is on, or was just cleared",
+      "The price seems too good",
+      "You're buying for a new driver or a business"
+    ],
+    work: [
+      "Computer scan for trouble codes",
+      "Engine, fluids and leak check",
+      "Brakes, tires, steering and suspension",
+      "Battery, charging and lights",
+      "Clear answers on what needs repair now and what can wait"
+    ]
   }
 };
 

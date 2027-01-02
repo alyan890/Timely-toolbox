@@ -2,7 +2,7 @@ import { business } from "@/data/business";
 
 export type Faq = { question: string; answer: string };
 
-const { laborRatePerHour, diagnosticsFrom } = business.pricing;
+const { laborRatePerHour, diagnosticsFrom, travelFeePerMile } = business.pricing;
 
 /** Homepage questions about the business as a whole. */
 export const homeFaqs: Faq[] = [
@@ -198,6 +198,27 @@ export const serviceFaqs: Record<string, Faq[]> = {
       question: "Can I drive with a slipping transmission?",
       answer:
         "It's best not to. Slipping creates heat that can damage it further, and the vehicle could lose drive in traffic. Park it somewhere safe and have it checked."
+    }
+  ],
+  "pre-purchase-inspection": [
+    {
+      question: "Can you inspect a car at the seller's home or a dealership?",
+      answer:
+        "Yes, as long as the seller agrees and there's safe, flat space to work. Ask them before you book, then send us the address and the vehicle's details."
+    },
+    {
+      question: "How much does a pre-purchase inspection cost?",
+      answer: `Tell us the vehicle and where it is, and we'll confirm the price before you book. Travel outside Maricopa, Casa Grande and Chandler is $${business.pricing.travelFeePerMile} per mile.`
+    },
+    {
+      question: "Do I need to be there?",
+      answer:
+        "It helps, because you can see what we find and ask questions. If you can't make it, tell us when you book and we'll agree how to reach you."
+    },
+    {
+      question: "Does Arizona law protect me if a used car breaks down?",
+      answer:
+        "It depends who sold it. Arizona law gives most used cars bought from a dealer a basic warranty for 15 days or 500 miles, whichever comes first. It doesn't cover problems you agreed to in writing, and the rule is for dealers, not private sellers. This is general information, not legal advice."
     }
   ]
 };

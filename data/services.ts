@@ -118,6 +118,16 @@ export const jobServices: MainService[] = [
     imageAlt: "Mechanic working in the engine bay of a vehicle",
     tags: ["Rebuilds", "Slipping", "Leaks"],
     description: "Slipping, hard shifts, leaks or no drive? We find the cause first, then repair or rebuild the transmission."
+  },
+  {
+    slug: "pre-purchase-inspection",
+    title: "Pre-Purchase Car Inspection",
+    shortTitle: "Car Inspection",
+    href: "/services/pre-purchase-inspection",
+    image: "/images/owner-at-work.webp",
+    imageAlt: "Mechanic checking the engine bay of a red Lincoln",
+    tags: ["Used cars", "Before you buy", "We go to the car"],
+    description: "Buying a used car? We go to where it's being sold, check it over and tell you what we found before you pay."
   }
 ];
 
@@ -211,6 +221,7 @@ export function getService(slug: string) {
 export const serviceOptions = [
   ...mainServices.map((service) => service.title),
   "Transmission Repair & Rebuilds",
+  "Pre-Purchase Car Inspection",
   "Fleet Services",
   ...specialtyServices.map((service) => service.title),
   "Not sure / Other"

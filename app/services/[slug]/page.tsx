@@ -27,7 +27,8 @@ const closestServices: Record<string, string[]> = {
   "electrical-repair": ["battery-starter-alternator", "automotive-diagnostics"],
   "general-automotive-repair": ["brake-services", "automotive-diagnostics"],
   "battery-starter-alternator": ["electrical-repair", "automotive-diagnostics"],
-  "transmission-repair": ["automotive-diagnostics", "engine-repair", "general-automotive-repair"]
+  "transmission-repair": ["automotive-diagnostics", "engine-repair", "general-automotive-repair"],
+  "pre-purchase-inspection": ["automotive-diagnostics", "brake-services", "transmission-repair"]
 };
 
 type Params = { params: Promise<{ slug: string }> };

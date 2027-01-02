@@ -59,5 +59,12 @@ export const serviceSeo: Record<string, { title: string; h1: string; description
     description:
       "Transmission slipping, leaking or shifting hard in Maricopa, AZ? We test it first, then repair or rebuild it. ASE certified, with an estimate before any work.",
     serviceType: "Transmission repair and rebuilding"
+  },
+  "pre-purchase-inspection": {
+    title: "Pre-Purchase Car Inspection, Maricopa",
+    h1: "Mobile Pre-Purchase Car Inspection",
+    description:
+      "Buying a used car in Maricopa, Casa Grande or Chandler, AZ? An ASE certified mobile mechanic checks it where it's being sold, before you pay for it.",
+    serviceType: "Mobile pre-purchase car inspection"
   }
 };

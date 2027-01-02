@@ -129,5 +129,20 @@ export const serviceGuides: Record<string, ServiceGuide> = {
       { title: "Where the Work Happens", text: "We can come to you for the first diagnosis. Removing and rebuilding a transmission is a bigger job, and where it's done depends on the vehicle and the space available. We'll agree the plan, the time needed and the estimate with you before work starts." },
       { title: "Don't Keep Driving a Slipping Transmission", text: "Slipping makes heat, and heat wears a transmission out faster. In Arizona, towing and summer traffic add even more. Stopping early can be the difference between a smaller repair and a full rebuild." }
     ]
+  },
+  "pre-purchase-inspection": {
+    tableTitle: "Red Flags When You View a Used Car",
+    rows: [
+      { symptom: "Engine already warm when you arrive", cause: "The seller may be hiding a hard cold start", action: "Ask to see it started cold" },
+      { symptom: "No warning lights when you turn the key", cause: "A bulb or the dash may have been tampered with", action: "Lights should come on briefly, then go out" },
+      { symptom: "Codes were just cleared", cause: "A fault may come back after you buy it", action: "Scan it and ask what was repaired" },
+      { symptom: "Uneven tire wear", cause: "Worn suspension, poor alignment or past damage", action: "Have the steering and suspension checked" },
+      { symptom: "Seller won't allow an inspection", cause: "There may be a problem they know about", action: "Be ready to walk away" }
+    ],
+    sections: [
+      { title: "How It Works", text: "Agree a time and place with the seller first, and get their permission for the inspection. Then send us the year, make, model, mileage and address. We need the keys, flat ground and room to work around the car." },
+      { title: "What We Can't See", text: "An inspection shows the car's condition that day. We don't take the engine or transmission apart, so it can't promise that nothing will fail later. It does help you avoid obvious problems and make a better decision." },
+      { title: "Check the Paperwork Too", text: "Make sure the seller's name is on the title, and look up the vehicle history with the VIN. In the Phoenix testing area, ask about emissions as well, because a check-engine light can cause a failed test." }
+    ]
   }
 };
