@@ -137,6 +137,24 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Battery, starter and alternator replacement",
       "Cable, ground and connection repair"
     ]
+  },
+  "transmission-repair": {
+    intro:
+      "Slipping, shifting hard or not moving at all? Transmission rebuilds are one of the jobs we do most. We test first, because not every shifting problem means you need a rebuild.",
+    signs: [
+      "Engine revs, but the vehicle barely speeds up",
+      "Hard, late or jerky shifts",
+      "A delay when you shift into Drive or Reverse",
+      "Fluid leaking under the vehicle",
+      "Burning smell, or a transmission warning light"
+    ],
+    work: [
+      "Transmission diagnosis and code testing",
+      "Fluid level, condition and leak checks",
+      "Transmission repairs",
+      "Transmission rebuilds",
+      "Cars, trucks and fleet vehicles"
+    ]
   }
 };
 

@@ -108,6 +108,16 @@ export const jobServices: MainService[] = [
     imageAlt: "Vehicle wiring harness opened up for electrical repair",
     tags: ["No-starts", "Dead batteries", "Charging faults"],
     description: "Car won't start? We test the battery, starter and alternator where it's parked, then replace the part that failed."
+  },
+  {
+    slug: "transmission-repair",
+    title: "Transmission Repair & Rebuilds",
+    shortTitle: "Transmission",
+    href: "/services/transmission-repair",
+    image: "/images/owner-engine-work.webp",
+    imageAlt: "Mechanic working in the engine bay of a vehicle",
+    tags: ["Rebuilds", "Slipping", "Leaks"],
+    description: "Slipping, hard shifts, leaks or no drive? We find the cause first, then repair or rebuild the transmission."
   }
 ];
 
@@ -200,6 +210,7 @@ export function getService(slug: string) {
 /** Options for the appointment form's "service needed" field. */
 export const serviceOptions = [
   ...mainServices.map((service) => service.title),
+  "Transmission Repair & Rebuilds",
   "Fleet Services",
   ...specialtyServices.map((service) => service.title),
   "Not sure / Other"

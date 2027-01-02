@@ -23,10 +23,11 @@ import { allServices, getService } from "@/data/services";
 import { pageMeta } from "@/lib/seo";
 
 const closestServices: Record<string, string[]> = {
-  "engine-repair": ["automotive-diagnostics"],
+  "engine-repair": ["automotive-diagnostics", "transmission-repair"],
   "electrical-repair": ["battery-starter-alternator", "automotive-diagnostics"],
   "general-automotive-repair": ["brake-services", "automotive-diagnostics"],
-  "battery-starter-alternator": ["electrical-repair", "automotive-diagnostics"]
+  "battery-starter-alternator": ["electrical-repair", "automotive-diagnostics"],
+  "transmission-repair": ["automotive-diagnostics", "engine-repair", "general-automotive-repair"]
 };
 
 type Params = { params: Promise<{ slug: string }> };

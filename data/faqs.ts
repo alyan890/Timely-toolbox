@@ -177,5 +177,27 @@ export const serviceFaqs: Record<string, Faq[]> = {
       answer:
         "Often around two to three years, because heat wears them out faster. Have yours tested once it's about two years old, then every year."
     }
+  ],
+  "transmission-repair": [
+    {
+      question: "Do you rebuild transmissions?",
+      answer:
+        "Yes. Transmission rebuilds are one of our most common jobs. Send your vehicle's year, make, model and engine, plus what it's doing, and we'll tell you the next step."
+    },
+    {
+      question: "How much does a transmission rebuild cost?",
+      answer:
+        "It depends on the vehicle, the type of transmission and what has worn out, so we don't quote a rebuild without testing it first. Diagnostics start at $125, and you get an estimate before any repair."
+    },
+    {
+      question: "Does a slipping transmission always need a rebuild?",
+      answer:
+        "No. Low fluid, a leak, a sensor or a solenoid can cause similar problems. Testing shows whether a smaller repair will fix it."
+    },
+    {
+      question: "Can I drive with a slipping transmission?",
+      answer:
+        "It's best not to. Slipping creates heat that can damage it further, and the vehicle could lose drive in traffic. Park it somewhere safe and have it checked."
+    }
   ]
 };

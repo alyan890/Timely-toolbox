@@ -77,8 +77,9 @@ export const articles: Article[] = [
           can make a real difference.
         </p>
         <p>
-          A shop can be the better choice for work that needs a lift or large equipment, such as a wheel alignment or
-          some major transmission jobs. A good mobile mechanic will tell you when that&apos;s the case.
+          A shop can be the better choice for work that needs a lift or large equipment, such as a wheel alignment.
+          Bigger jobs such as a <Link href="/services/transmission-repair">transmission rebuild</Link> need more planning
+          than a normal visit. A good mobile mechanic will explain where and how the work would be done.
         </p>
 
         <h2>Why paying for a diagnosis can save money</h2>
@@ -169,8 +170,11 @@ export const articles: Article[] = [
             </tr>
             <tr>
               <td>Engine or transmission removal</td>
-              <td>Usually not</td>
-              <td>Needs a lift and heavy equipment</td>
+              <td>Not in a normal visit</td>
+              <td>
+                Needs planning, space and heavy equipment. We do{" "}
+                <Link href="/services/transmission-repair">transmission rebuilds</Link>, so ask us first
+              </td>
             </tr>
             <tr>
               <td>Bodywork and paint</td>

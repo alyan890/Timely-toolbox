@@ -114,5 +114,20 @@ export const serviceGuides: Record<string, ServiceGuide> = {
       { title: "You Don't Need a Tow", text: "The vehicle doesn't have to run for us to work on it. Tell us where it's parked, what happens when you turn the key and what the lights do, and we'll check availability." },
       { title: "Batteries and Arizona Heat", text: "Heat shortens battery life. Once a battery is about two years old, have it tested, ideally before summer. Our battery guide explains the warning signs and how to make one last longer." }
     ]
+  },
+  "transmission-repair": {
+    tableTitle: "What Is Your Transmission Telling You?",
+    rows: [
+      { symptom: "Revs rise but speed doesn't", cause: "Low fluid or worn clutches inside", action: "Stop driving it and have it tested" },
+      { symptom: "Hard or late shifts", cause: "Fluid, a solenoid, a sensor or internal wear", action: "Read the codes before choosing a repair" },
+      { symptom: "Red or brown fluid under the car", cause: "A pan gasket, seal or cooler line", action: "Fix the leak before the fluid runs low" },
+      { symptom: "Slow to go into Drive or Reverse", cause: "Low fluid, low pressure or worn parts", action: "Check the fluid and pressure first" },
+      { symptom: "No drive in any gear", cause: "Internal failure, a linkage or an axle", action: "Leave it parked and call us" }
+    ],
+    sections: [
+      { title: "Repair, Rebuild or Replace?", text: "A leak, sensor or solenoid can often be repaired without a rebuild. A rebuild means taking the transmission apart and replacing the worn parts inside. Replacing it means fitting another unit. We'll explain which options make sense for your vehicle and what each would cost." },
+      { title: "Where the Work Happens", text: "We can come to you for the first diagnosis. Removing and rebuilding a transmission is a bigger job, and where it's done depends on the vehicle and the space available. We'll agree the plan, the time needed and the estimate with you before work starts." },
+      { title: "Don't Keep Driving a Slipping Transmission", text: "Slipping makes heat, and heat wears a transmission out faster. In Arizona, towing and summer traffic add even more. Stopping early can be the difference between a smaller repair and a full rebuild." }
+    ]
   }
 };

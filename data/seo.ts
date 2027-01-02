@@ -52,5 +52,12 @@ export const serviceSeo: Record<string, { title: string; h1: string; description
     description:
       "Car won't start in Maricopa, AZ? We come to you to test and replace the battery, starter or alternator, so you may not need a tow. Tuesday to Saturday.",
     serviceType: "Mobile battery, starter and alternator replacement"
+  },
+  "transmission-repair": {
+    title: "Transmission Repair in Maricopa, AZ",
+    h1: "Transmission Repair & Rebuilds in Maricopa, AZ",
+    description:
+      "Transmission slipping, leaking or shifting hard in Maricopa, AZ? We test it first, then repair or rebuild it. ASE certified, with an estimate before any work.",
+    serviceType: "Transmission repair and rebuilding"
   }
 };
